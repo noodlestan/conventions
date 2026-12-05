@@ -34,13 +34,4 @@
 - `LICENSE-MIT`
 - `CHANGELOG.md`
 
-**Dependencies:**
-
-- Runtime:
-  - `@noodlestan/conventions-typescript` @ `*`
-
-**Scaffolders:**
-
-- Scaffolder Skeleton: Conventions Lib
-
 **License:** License: Noodlestan 2026 MIT
