@@ -1,0 +1,17 @@
+# Module
+
+## NPM Package Deployment: License Conventions
+
+**Owner:** Package: License Conventions
+
+**Status:** `PENDING`
+
+**Build:** Deployment Build: NPM Command
+
+**Deploy:** Deployment Command: NPM Package CLI
+
+**Canonical Name:** `@noodlestan/conventions-license`
+
+**Registry:** `https://registry.npmjs.org`
+
+**Access:** `public`

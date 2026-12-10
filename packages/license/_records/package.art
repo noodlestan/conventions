@@ -1,0 +1,42 @@
+# Module
+
+## Package: License Conventions
+
+**Name:** `license`
+
+**Purpose:** Define the Noodlestan MIT license in repository and package file formats.
+
+**Description:** Conventions for placing the approved full-text Noodlestan MIT license at a repository root or in a published package.
+
+**Path:** `packages/license/`
+
+**Canonical Name:** `@noodlestan/conventions-license`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- license
+- mit
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-conventions` — package ownership, authoring, and validation meta-conventions.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

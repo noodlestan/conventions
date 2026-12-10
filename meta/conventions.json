@@ -40,6 +40,12 @@
     "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
   },
   {
+    "name": "@noodlestan/conventions-license",
+    "version": "0.1.0",
+    "description": "Conventions for placing the approved full-text Noodlestan MIT license at a repository root or in a published package.",
+    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
+  },
+  {
     "name": "@noodlestan/conventions-package",
     "version": "0.1.0",
     "description": "Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.",

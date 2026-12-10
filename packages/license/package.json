@@ -1,0 +1,38 @@
+{
+  "name": "@noodlestan/conventions-license",
+  "version": "0.1.0",
+  "description": "Conventions for placing the approved full-text Noodlestan MIT license at a repository root or in a published package.",
+  "keywords": [
+    "license",
+    "mit",
+    "conventions"
+  ],
+  "author": "Noodlestan Collective",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noodlestan/conventions.git",
+    "directory": "packages/license"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "art",
+    "README.md",
+    "LICENSE-MIT",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noodlestan/conventions-conventions": "0.1.0"
+  },
+  "scripts": {
+    "lint": "prettier . -c",
+    "lint:fix": "prettier . -c --write",
+    "ci": "npm run lint"
+  }
+}

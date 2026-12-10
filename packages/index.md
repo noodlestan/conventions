@@ -2,7 +2,7 @@
 
 > ⚠️ Auto-generated, do not modify.
 
-The repository hosts 13 convention packages under `packages/`. Each package owns
+The repository hosts 14 convention packages under `packages/`. Each package owns
 its documents and declares its dependencies as npm dependencies; the authoritative
 shape is in each package's `_records/package.art`.
 
@@ -16,6 +16,7 @@ shape is in each package's `_records/package.art`.
 | Guide — `@noodlestan/conventions-guide`                       | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`, `@noodlestan/conventions-package`, `@noodlestan/conventions-repository` | [index](./guide/art/index.md)            |
 | JSX — `@noodlestan/conventions-jsx`                           | 0.0.1   | 0.0.1       | `@noodlestan/conventions-typescript`                                                                           | [index](./jsx/art/index.md)              |
 | Knowledge — `@noodlestan/conventions-knowledge`               | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                                                          | [index](./knowledge/art/index.md)        |
+| License — `@noodlestan/conventions-license`                   | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                                                          | [index](./license/art/index.md)          |
 | Package — `@noodlestan/conventions-package`                   | 0.1.0   | unpublished | `@noodlestan/conventions-abstract-package`                                                                     | [index](./package/art/index.md)          |
 | README — `@noodlestan/conventions-readme`                     | 0.1.0   | unpublished | `@noodlestan/conventions-package`, `@noodlestan/conventions-repository`                                        | [index](./readme/art/index.md)           |
 | Repository — `@noodlestan/conventions-repository`             | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`, `@noodlestan/conventions-package`                                       | [index](./repository/art/index.md)       |
