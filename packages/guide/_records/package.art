@@ -1,0 +1,45 @@
+# Module
+
+## Package: Guide Conventions
+
+**Name:** `guide`
+
+**Purpose:** Define guide headings and the minimum operational content for repositories, projects, and packages.
+
+**Description:** Conventions for record-derived guide identity, navigation and layout references, workflow references, setup instructions, and focused and completion-level verification.
+
+**Path:** `packages/guide/`
+
+**Canonical Name:** `@noodlestan/conventions-guide`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- guide
+- documentation
+- workflow
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose conventions.
+- **Policy input:** `@noodlestan/conventions-repository` — repository record and root-guide context.
+- **Policy input:** `@noodlestan/conventions-conventions` — package ownership and validation meta-conventions.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT
