@@ -28,6 +28,14 @@ A standalone repository gives conventions a stable home: consumers depend on pac
 - **Versioned and traceable** — every package carries a version, a changelog, and a publication record.
 - **One owner per document** — shared material is inherited through a package dependency, never copied.
 
+## Ecosystem Orientation
+
+The Noodlestan ecosystem is governed by conventions and policies. Conventions define how repositories, packages, records, plans, guides, manifests, and commits are structured; policies define permitted actions and valid formats.
+
+The ecosystem is normalization-driven: similar resources follow the same recognizable pattern through guides, conventions, policies, templates, schemas, and examples. When a local instruction conflicts with an established pattern, investigate the pattern first. Treat exceptions as suspicious until their purpose is understood and explicitly justified; never silently create a convention, override an ignore rule, or add lifecycle actions such as staging, committing, or pushing.
+
+These conventions exist so scaffolding and planning agents can rely on reusable rules instead of repeating structural instructions in every plan. They also give reviewing agents a complete basis for validating scaffold and layout changes, not only code patterns.
+
 ## Definitions
 
 - **Convention package** — one npm package per coherent concern, living at `packages/{name}/`. Example: `@noodlestan/conventions-typescript`.

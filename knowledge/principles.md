@@ -9,3 +9,6 @@ The principles behind the package design, the distribution model, and the author
 - **Inheritance over duplication** — one owner for every document, and anything shared inherited from the nearest common package instead of copied, so a refinement lands once instead of forking.
 - **Refinement over freeze** — conventions revised incrementally from the feedback of the projects that adopt them, because a rule nobody revises from evidence becomes debt.
 - **Release over accumulation** — continuous movement from proposal to adopted, published package, because a refinement that is never distributed never reaches the code it is meant to change.
+- **Normalization over exception** — investigate an established pattern before introducing a local variation, because unexplained exceptions become drift.
+- **Validation over assumption** — validate structure, ownership, dependencies, and policies explicitly, because a scaffold is incomplete when only its code is correct.
+- **No silent lifecycle actions** — agents do not silently override ignore rules or stage, commit, or push, because repository state changes require explicit intent.

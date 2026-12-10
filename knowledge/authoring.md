@@ -4,6 +4,13 @@
 
 These rules apply to every package under `packages/`. They describe how documents are structured, how a rule is written, how groups relate to the index, and what must be true before a package ships. The principles these rules serve are in [principles.md](principles.md).
 
+## Ownership and Dependencies
+
+- Give every rule one owning package; place shared material in the nearest common package.
+- Prefer a dependency or explicit reference over repetition. A depending package adds or constrains its base; it does not restate it.
+- Keep generic structure separate from stack-specific policy. A stack-specific convention may depend on a generic convention but must not redefine its scope.
+- Scaffold and review packages against the package shape, dependency model, and validation rules in [design/dependencies.md](design/dependencies.md).
+
 ## Package Anatomy
 
 ```text
@@ -122,6 +129,12 @@ Rules for a source document:
 - The inventory, the package record, and the files on disk describe the same package set.
 - The version is bumped and `CHANGELOG.md` describes what changed.
 - `npm run ci` passes.
+
+## Scaffolding and Validation
+
+- A scaffold records its intended scope, dependencies, and unresolved authoring work before rules are written.
+- A reviewer validates the full resource shape and its references, not only the convention examples.
+- When a required policy is absent, request an authoritative example before encoding a scaffold-specific rule.
 
 ## Known Exceptions
 

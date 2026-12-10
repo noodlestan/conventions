@@ -9,6 +9,13 @@
 | [overview.md](overview.md)     | Overview of the Conventions repository: benefits, definitions, use cases, and how it works |
 | [principles.md](principles.md) | Principles guiding the design, distribution, and authoring of this repository              |
 | [authoring.md](authoring.md)   | Rules and guidelines for authors of convention documents                                   |
+| [components.md](components.md) | Components of the conventions ecosystem and their validation responsibilities              |
+
+## Design Documents
+
+| Document                                         | Purpose                                                                  |
+| ------------------------------------------------ | ------------------------------------------------------------------------ |
+| [design/dependencies.md](design/dependencies.md) | Dependency, inheritance, ownership, and validation rules for conventions |
 
 ## Decision Records
 
