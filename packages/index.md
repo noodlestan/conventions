@@ -2,23 +2,24 @@
 
 > ⚠️ Auto-generated, do not modify.
 
-The repository hosts 9 convention packages under `packages/`. Each package owns
+The repository hosts 10 convention packages under `packages/`. Each package owns
 its documents and declares its dependencies as npm dependencies; the authoritative
 shape is in each package's `_records/package.art`.
 
 ## Convention Packages
 
-| Name / Package                                                | Version | Published   | Depends on                                 | Index                                    |
-| ------------------------------------------------------------- | ------- | ----------- | ------------------------------------------ | ---------------------------------------- |
-| Abstract Package — `@noodlestan/conventions-abstract-package` | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`      | [index](./abstract-package/art/index.md) |
-| Commits — `@noodlestan/conventions-commits`                   | 0.0.1   | 0.0.1       | —                                          | —                                        |
-| Convention Package — `@noodlestan/conventions-conventions`    | 0.1.0   | unpublished | —                                          | [index](./conventions/art/index.md)      |
-| JSX — `@noodlestan/conventions-jsx`                           | 0.0.1   | 0.0.1       | `@noodlestan/conventions-typescript`       | [index](./jsx/art/index.md)              |
-| Package — `@noodlestan/conventions-package`                   | 0.1.0   | unpublished | `@noodlestan/conventions-abstract-package` | [index](./package/art/index.md)          |
-| SCSS — `@noodlestan/conventions-scss`                         | 0.0.1   | 0.0.1       | —                                          | [index](./scss/art/index.md)             |
-| SolidJS — `@noodlestan/conventions-solidjs`                   | 0.0.1   | 0.0.1       | `@noodlestan/conventions-jsx`              | [index](./solidjs/art/index.md)          |
-| TypeScript — `@noodlestan/conventions-typescript`             | 0.1.0   | 0.1.0       | —                                          | [index](./typescript/art/index.md)       |
-| Unit Tests — `@noodlestan/conventions-unit-tests`             | 0.1.0   | 0.1.0       | `@noodlestan/conventions-typescript`       | [index](./unit-tests/art/index.md)       |
+| Name / Package                                                | Version | Published   | Depends on                                                               | Index                                    |
+| ------------------------------------------------------------- | ------- | ----------- | ------------------------------------------------------------------------ | ---------------------------------------- |
+| Abstract Package — `@noodlestan/conventions-abstract-package` | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                    | [index](./abstract-package/art/index.md) |
+| Commits — `@noodlestan/conventions-commits`                   | 0.0.1   | 0.0.1       | —                                                                        | —                                        |
+| Convention Package — `@noodlestan/conventions-conventions`    | 0.1.0   | unpublished | —                                                                        | [index](./conventions/art/index.md)      |
+| JSX — `@noodlestan/conventions-jsx`                           | 0.0.1   | 0.0.1       | `@noodlestan/conventions-typescript`                                     | [index](./jsx/art/index.md)              |
+| Package — `@noodlestan/conventions-package`                   | 0.1.0   | unpublished | `@noodlestan/conventions-abstract-package`                               | [index](./package/art/index.md)          |
+| Repository — `@noodlestan/conventions-repository`             | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`, `@noodlestan/conventions-package` | [index](./repository/art/index.md)       |
+| SCSS — `@noodlestan/conventions-scss`                         | 0.0.1   | 0.0.1       | —                                                                        | [index](./scss/art/index.md)             |
+| SolidJS — `@noodlestan/conventions-solidjs`                   | 0.0.1   | 0.0.1       | `@noodlestan/conventions-jsx`                                            | [index](./solidjs/art/index.md)          |
+| TypeScript — `@noodlestan/conventions-typescript`             | 0.1.0   | 0.1.0       | —                                                                        | [index](./typescript/art/index.md)       |
+| Unit Tests — `@noodlestan/conventions-unit-tests`             | 0.1.0   | 0.1.0       | `@noodlestan/conventions-typescript`                                     | [index](./unit-tests/art/index.md)       |
 
 ## How to update this index
 
