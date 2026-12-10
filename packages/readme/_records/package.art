@@ -1,0 +1,43 @@
+# Module
+
+## Package: README Conventions
+
+**Name:** `readme`
+
+**Purpose:** Define public README conventions for repositories, projects, packages, and applications.
+
+**Description:** Rules for README identity, record-derived purpose and description, adoption and contents, authoritative links, development, and license presentation.
+
+**Path:** `packages/readme/`
+
+**Canonical Name:** `@noodlestan/conventions-readme`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- readme
+- documentation
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose.
+- **Reference:** `@noodlestan/conventions-repository` — repository and root-resource context.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

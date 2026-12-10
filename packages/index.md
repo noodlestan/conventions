@@ -2,7 +2,7 @@
 
 > ⚠️ Auto-generated, do not modify.
 
-The repository hosts 12 convention packages under `packages/`. Each package owns
+The repository hosts 13 convention packages under `packages/`. Each package owns
 its documents and declares its dependencies as npm dependencies; the authoritative
 shape is in each package's `_records/package.art`.
 
@@ -17,6 +17,7 @@ shape is in each package's `_records/package.art`.
 | JSX — `@noodlestan/conventions-jsx`                           | 0.0.1   | 0.0.1       | `@noodlestan/conventions-typescript`                                                                           | [index](./jsx/art/index.md)              |
 | Knowledge — `@noodlestan/conventions-knowledge`               | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                                                          | [index](./knowledge/art/index.md)        |
 | Package — `@noodlestan/conventions-package`                   | 0.1.0   | unpublished | `@noodlestan/conventions-abstract-package`                                                                     | [index](./package/art/index.md)          |
+| README — `@noodlestan/conventions-readme`                     | 0.1.0   | unpublished | `@noodlestan/conventions-package`, `@noodlestan/conventions-repository`                                        | [index](./readme/art/index.md)           |
 | Repository — `@noodlestan/conventions-repository`             | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`, `@noodlestan/conventions-package`                                       | [index](./repository/art/index.md)       |
 | SCSS — `@noodlestan/conventions-scss`                         | 0.0.1   | 0.0.1       | —                                                                                                              | [index](./scss/art/index.md)             |
 | SolidJS — `@noodlestan/conventions-solidjs`                   | 0.0.1   | 0.0.1       | `@noodlestan/conventions-jsx`                                                                                  | [index](./solidjs/art/index.md)          |
