@@ -1,0 +1,17 @@
+# Module
+
+## NPM Package Deployment: Convention Package Conventions
+
+**Owner:** Package: Convention Package Conventions
+
+**Status:** `PENDING`
+
+**Build:** Deployment Build: NPM Command
+
+**Deploy:** Deployment Command: NPM Package CLI
+
+**Canonical Name:** `@noodlestan/conventions-conventions`
+
+**Registry:** `https://registry.npmjs.org`
+
+**Access:** `public`

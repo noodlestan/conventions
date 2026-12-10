@@ -1,0 +1,39 @@
+# Module
+
+## Package: Convention Package Conventions
+
+**Purpose:** Meta-conventions for authoring, composing, scaffolding, and validating convention packages.
+
+**Description:** Generic rules for package ownership, dependency composition, authoring shape, and validation.
+
+**Path:** `packages/conventions/`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- conventions
+- authoring
+- package-design
+- validation
+
+**Published:** `true`
+
+**Canonical Name:** `@noodlestan/conventions-conventions`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:** None. This is the root convention package.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

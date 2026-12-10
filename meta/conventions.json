@@ -6,6 +6,12 @@
     "dependencies": {}
   },
   {
+    "name": "@noodlestan/conventions-conventions",
+    "version": "0.1.0",
+    "description": "Generic rules for package ownership, dependency composition, authoring shape, and validation.",
+    "dependencies": {}
+  },
+  {
     "name": "@noodlestan/conventions-jsx",
     "version": "0.0.1",
     "description": "Reference conventions for JSX, extending TypeScript conventions.",
