@@ -1,0 +1,39 @@
+{
+  "name": "@noodlestan/conventions-abstract-package",
+  "version": "0.1.0",
+  "description": "Conventions for coherent package boundaries, unit distinctions, dependency semantics, and validation across concrete and non-concrete packages.",
+  "keywords": [
+    "package",
+    "abstract-package",
+    "conventions",
+    "architecture"
+  ],
+  "author": "Noodlestan Collective",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noodlestan/conventions.git",
+    "directory": "packages/abstract-package"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "art",
+    "README.md",
+    "LICENSE-MIT",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noodlestan/conventions-conventions": "0.1.0"
+  },
+  "scripts": {
+    "lint": "prettier . -c",
+    "lint:fix": "prettier . -c --write",
+    "ci": "npm run lint"
+  }
+}

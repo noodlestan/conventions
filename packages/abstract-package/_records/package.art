@@ -1,0 +1,41 @@
+# Module
+
+## Package: Abstract Package Conventions
+
+**Purpose:** Define the stack-neutral shape and composition of package-shaped units.
+
+**Description:** Conventions for coherent package boundaries, unit distinctions, dependency semantics, and validation across concrete and non-concrete packages.
+
+**Path:** `packages/abstract-package/`
+
+**Canonical Name:** `@noodlestan/conventions-abstract-package`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- package
+- abstract-package
+- conventions
+- architecture
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions` — package ownership, composition, authoring, and validation meta-conventions.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

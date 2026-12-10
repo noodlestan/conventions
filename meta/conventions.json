@@ -1,5 +1,11 @@
 [
   {
+    "name": "@noodlestan/conventions-abstract-package",
+    "version": "0.1.0",
+    "description": "Conventions for coherent package boundaries, unit distinctions, dependency semantics, and validation across concrete and non-concrete packages.",
+    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
+  },
+  {
     "name": "@noodlestan/conventions-commits",
     "version": "0.0.1",
     "description": "Commit conventions for Noodlestan.",
