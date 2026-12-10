@@ -1,0 +1,42 @@
+# Module
+
+## Package: Knowledge Conventions
+
+**Purpose:** Define the layout and ownership of repository and package knowledge.
+
+**Description:** Conventions for knowledge indexes, core documents, design and UX documents, architectural decisions, and reachability.
+
+**Path:** `packages/knowledge/`
+
+**Canonical Name:** `@noodlestan/conventions-knowledge`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- knowledge
+- documentation
+- architecture
+- ux
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-conventions` — package ownership, composition, authoring, and validation meta-conventions.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

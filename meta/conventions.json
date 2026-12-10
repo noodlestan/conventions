@@ -24,6 +24,12 @@
     "dependencies": { "@noodlestan/conventions-typescript": "*" }
   },
   {
+    "name": "@noodlestan/conventions-knowledge",
+    "version": "0.1.0",
+    "description": "Conventions for knowledge indexes, core documents, design and UX documents, architectural decisions, and reachability.",
+    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
+  },
+  {
     "name": "@noodlestan/conventions-package",
     "version": "0.1.0",
     "description": "Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.",
