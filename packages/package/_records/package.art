@@ -1,0 +1,42 @@
+# Module
+
+## Package: Package Conventions
+
+**Name:** `package`
+
+**Purpose:** Define the concrete package record required for package identity and purpose.
+
+**Description:** Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.
+
+**Path:** `packages/package/`
+
+**Canonical Name:** `@noodlestan/conventions-package`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- package
+- package-record
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-abstract-package` — abstract package shape and composition.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT
