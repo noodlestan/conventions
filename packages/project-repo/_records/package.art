@@ -1,0 +1,53 @@
+# Module
+
+## Package: Project Repository Conventions
+
+**Name:** `project-repo`
+
+**Purpose:** Define project-repository conventions for a repository that serves as a project's implementation or planning home.
+
+**Description:** Conventions for identifying a repository as a project's implementation or planning home, recording project/repository ownership and relationship, root project and repository resource integration, and project-level lifecycle and planning boundaries.
+
+**Path:** `packages/project-repo/`
+
+**Canonical Name:** `@noodlestan/conventions-project-repo`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- project
+- repository
+- ownership
+- planning
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-repository` — root repository record, scaffold, and planning locations.
+- **Reference:** `@noodlestan/conventions-package` — package identity for resources listed by a project.
+- **Reference:** `@noodlestan/conventions-project-package` — project-owned package ownership and lifecycle conventions.
+- **Reference:** `@noodlestan/conventions-guide` — root guide structure and record references.
+- **Reference:** `@noodlestan/conventions-knowledge` — project knowledge ownership and reachability.
+- **Reference:** `@noodlestan/conventions-license` — license resource referenced by project records.
+- **Reference:** `@noodlestan/conventions-npm-manifest` — root manifest fields and dependency pinning.
+- **Reference:** `@noodlestan/conventions-application` — application resource behavior rules.
+- **Reference:** `@noodlestan/conventions-library` — library resource behavior rules.
+- **Policy input:** `@noodlestan/conventions-conventions` — single ownership, dependency composition, and validation rules.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

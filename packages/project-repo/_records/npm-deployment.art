@@ -1,0 +1,17 @@
+# Module
+
+## NPM Package Deployment: Project Repository Conventions
+
+**Owner:** Package: Project Repository Conventions
+
+**Status:** `PENDING`
+
+**Build:** Deployment Build: NPM Command
+
+**Deploy:** Deployment Command: NPM Package CLI
+
+**Canonical Name:** `@noodlestan/conventions-project-repo`
+
+**Registry:** `https://registry.npmjs.org`
+
+**Access:** `public`

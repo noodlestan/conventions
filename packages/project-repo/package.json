@@ -1,0 +1,49 @@
+{
+  "name": "@noodlestan/conventions-project-repo",
+  "version": "0.1.0",
+  "description": "Conventions for identifying a repository as a project's implementation or planning home, recording project/repository ownership and relationship, root project and repository resource integration, and project-level lifecycle and planning boundaries.",
+  "keywords": [
+    "project",
+    "repository",
+    "ownership",
+    "planning",
+    "conventions"
+  ],
+  "author": "Noodlestan Collective",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noodlestan/conventions.git",
+    "directory": "packages/project-repo"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "art",
+    "README.md",
+    "LICENSE-MIT",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noodlestan/conventions-application": "0.1.0",
+    "@noodlestan/conventions-conventions": "0.1.0",
+    "@noodlestan/conventions-guide": "0.1.0",
+    "@noodlestan/conventions-knowledge": "0.1.0",
+    "@noodlestan/conventions-library": "0.1.0",
+    "@noodlestan/conventions-license": "0.1.0",
+    "@noodlestan/conventions-npm-manifest": "0.1.0",
+    "@noodlestan/conventions-package": "0.1.0",
+    "@noodlestan/conventions-project-package": "0.1.0",
+    "@noodlestan/conventions-repository": "0.1.0"
+  },
+  "scripts": {
+    "lint": "prettier . -c",
+    "lint:fix": "prettier . -c --write",
+    "ci": "npm run lint"
+  }
+}
