@@ -1,0 +1,52 @@
+# Module
+
+## Package: Project Package Conventions
+
+**Name:** `project-package`
+
+**Purpose:** Define project-owned package context without redefining generic package or package-type rules.
+
+**Description:** Conventions for identifying a package as a project-owned resource, recording project ownership and relationship, project-package path and lifecycle metadata, and distinguishing project context from application or library behavior.
+
+**Path:** `packages/project-package/`
+
+**Canonical Name:** `@noodlestan/conventions-project-package`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- project
+- package
+- ownership
+- lifecycle
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose.
+- **Reference:** `@noodlestan/conventions-repository` — project and repository relationship context.
+- **Reference:** `@noodlestan/conventions-guide` — guide layout and operating instructions.
+- **Reference:** `@noodlestan/conventions-readme` — README identity and adoption content.
+- **Reference:** `@noodlestan/conventions-license` — license-file format.
+- **Reference:** `@noodlestan/conventions-npm-manifest` — generic manifest fields and dependency pinning.
+- **Reference:** `@noodlestan/conventions-application` — application-specific package behavior.
+- **Reference:** `@noodlestan/conventions-library` — library-specific package behavior.
+- **Policy input:** `@noodlestan/conventions-conventions` — ownership and dependency composition rules.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

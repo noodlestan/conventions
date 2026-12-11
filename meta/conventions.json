@@ -87,6 +87,22 @@
     "dependencies": { "@noodlestan/conventions-abstract-package": "0.1.0" }
   },
   {
+    "name": "@noodlestan/conventions-project-package",
+    "version": "0.1.0",
+    "description": "Conventions for identifying a package as a project-owned resource, recording project ownership and relationship, project-package path and lifecycle metadata, and distinguishing project context from application or library behavior.",
+    "dependencies": {
+      "@noodlestan/conventions-application": "0.1.0",
+      "@noodlestan/conventions-conventions": "0.1.0",
+      "@noodlestan/conventions-guide": "0.1.0",
+      "@noodlestan/conventions-license": "0.1.0",
+      "@noodlestan/conventions-library": "0.1.0",
+      "@noodlestan/conventions-npm-manifest": "0.1.0",
+      "@noodlestan/conventions-package": "0.1.0",
+      "@noodlestan/conventions-readme": "0.1.0",
+      "@noodlestan/conventions-repository": "0.1.0"
+    }
+  },
+  {
     "name": "@noodlestan/conventions-readme",
     "version": "0.1.0",
     "description": "Rules for README identity, record-derived purpose and description, adoption and contents, authoritative links, development, and license presentation.",
