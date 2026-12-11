@@ -53,6 +53,19 @@
     "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
   },
   {
+    "name": "@noodlestan/conventions-library",
+    "version": "0.1.0",
+    "description": "Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, and recording the runtime constraints consumers can rely on.",
+    "dependencies": {
+      "@noodlestan/conventions-guide": "0.1.0",
+      "@noodlestan/conventions-knowledge": "0.1.0",
+      "@noodlestan/conventions-license": "0.1.0",
+      "@noodlestan/conventions-npm-manifest": "0.1.0",
+      "@noodlestan/conventions-package": "0.1.0",
+      "@noodlestan/conventions-readme": "0.1.0"
+    }
+  },
+  {
     "name": "@noodlestan/conventions-license",
     "version": "0.1.0",
     "description": "Conventions for placing the approved full-text Noodlestan MIT license at a repository root or in a published package.",

@@ -2,7 +2,7 @@
 
 > ⚠️ Auto-generated, do not modify.
 
-The repository hosts 16 convention packages under `packages/`. Each package owns
+The repository hosts 17 convention packages under `packages/`. Each package owns
 its documents and declares its dependencies as npm dependencies; the authoritative
 shape is in each package's `_records/package.art`.
 
@@ -17,6 +17,7 @@ shape is in each package's `_records/package.art`.
 | Guide — `@noodlestan/conventions-guide`                       | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`, `@noodlestan/conventions-package`, `@noodlestan/conventions-repository`                                                                                                       | [index](./guide/art/index.md)            |
 | JSX — `@noodlestan/conventions-jsx`                           | 0.0.1   | 0.0.1       | `@noodlestan/conventions-typescript`                                                                                                                                                                                 | [index](./jsx/art/index.md)              |
 | Knowledge — `@noodlestan/conventions-knowledge`               | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                                                                                                                                                                | [index](./knowledge/art/index.md)        |
+| Library — `@noodlestan/conventions-library`                   | 0.1.0   | unpublished | `@noodlestan/conventions-guide`, `@noodlestan/conventions-knowledge`, `@noodlestan/conventions-license`, `@noodlestan/conventions-npm-manifest`, `@noodlestan/conventions-package`, `@noodlestan/conventions-readme` | [index](./library/art/index.md)          |
 | License — `@noodlestan/conventions-license`                   | 0.1.0   | unpublished | `@noodlestan/conventions-conventions`                                                                                                                                                                                | [index](./license/art/index.md)          |
 | NPM Manifest — `@noodlestan/conventions-npm-manifest`         | 0.1.0   | unpublished | `@noodlestan/conventions-package`, `@noodlestan/conventions-repository`                                                                                                                                              | [index](./npm-manifest/art/index.md)     |
 | Package — `@noodlestan/conventions-package`                   | 0.1.0   | unpublished | `@noodlestan/conventions-abstract-package`                                                                                                                                                                           | [index](./package/art/index.md)          |
