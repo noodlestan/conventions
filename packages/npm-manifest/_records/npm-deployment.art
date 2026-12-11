@@ -1,0 +1,17 @@
+# Module
+
+## NPM Package Deployment: NPM Manifest Conventions
+
+**Owner:** Package: NPM Manifest Conventions
+
+**Status:** `PENDING`
+
+**Build:** Deployment Build: NPM Command
+
+**Deploy:** Deployment Command: NPM Package CLI
+
+**Canonical Name:** `@noodlestan/conventions-npm-manifest`
+
+**Registry:** `https://registry.npmjs.org`
+
+**Access:** `public`

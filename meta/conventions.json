@@ -46,6 +46,15 @@
     "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
   },
   {
+    "name": "@noodlestan/conventions-npm-manifest",
+    "version": "0.1.0",
+    "description": "NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files.",
+    "dependencies": {
+      "@noodlestan/conventions-package": "0.1.0",
+      "@noodlestan/conventions-repository": "0.1.0"
+    }
+  },
+  {
     "name": "@noodlestan/conventions-package",
     "version": "0.1.0",
     "description": "Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.",

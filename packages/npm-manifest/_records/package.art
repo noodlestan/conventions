@@ -1,0 +1,47 @@
+# Module
+
+## Package: NPM Manifest Conventions
+
+**Name:** `npm-manifest`
+
+**Purpose:** Define NPM manifest rules for repositories and packages.
+
+**Description:** NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files.
+
+**Path:** `packages/npm-manifest/`
+
+**Canonical Name:** `@noodlestan/conventions-npm-manifest`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- npm
+- package-json
+- manifest
+- conventions
+
+**Published:** `true`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Dependencies:**
+
+- **Extension:** `@noodlestan/conventions-package` — package-record identity, path, and description fields.
+- **Reference:** `@noodlestan/conventions-repository` — root repository-record identity and description fields.
+- **Policy input:** `$OPS/knowledge/design/npm-manifests.md` — manifest fields, field order, and dependency pinning.
+- **Policy input:** `$OPS/knowledge/design/dependency-sets.md` — named dependency-set completeness and version kinds.
+- **Policy input:** `$OPS/knowledge/design/art-dependencies.md` — `artDependencies` entry schema and root-level use.
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT
