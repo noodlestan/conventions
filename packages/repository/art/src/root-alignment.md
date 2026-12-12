@@ -2,7 +2,7 @@
 
 **Purpose:** Keep the root repository scaffold coherent as resources change.
 
-**Description:** These rules require root records, declared resources, the root manifest when present, and adopted convention references to agree. They do not define the content of those resources.
+**Description:** Root records, declared resources, and the root manifest must agree. Shared conventions are governed by the Guide group.
 
 ## Convention: Root Resource Alignment
 
@@ -24,25 +24,4 @@ Guide: _guide.md
 Manifest: package.json
 Layout: knowledge/
 Files: knowledge/  # present
-```
-
-## Convention: Adopted Convention References
-
-**Summary:** Reference adopted convention packages from the root guide instead of copying their rules.
-
-**Avoid:**
-
-```md
-## Conventions
-
-Repository-specific copies of package and TypeScript rules.
-```
-
-**Prefer:**
-
-```md
-## Conventions
-
-- `node_modules/@noodlestan/conventions-package/art/index.md`
-- `node_modules/@noodlestan/conventions-typescript/art/index.md`
 ```

@@ -1,4 +1,4 @@
-# Repository Examples
+# Consumers: Repository Conventions
 
 - `checkouts/art-md/_guide.md` — implementation monorepo with roadmap, backlog, records, knowledge, CLI, libraries, spec, and tests.
 - `checkouts/art-domains/_guide.md` — planning-only repository with records, knowledge, roadmap, and backlog.

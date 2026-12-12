@@ -2,15 +2,11 @@
 
 ## Package: Repository Conventions
 
-**Name:** `repository`
-
 **Purpose:** Define the root repository scaffold, records, and alignment without assuming a technology stack.
 
-**Description:** Conventions for the root repository record, optional project relationship, root guide and resource locations, and consistency across root resources.
+**Description:** Conventions for root repository records and relationships, the repository guide, README and license scaffold, planning and knowledge locations, and alignment between root resources.
 
 **Path:** `packages/repository/`
-
-**Canonical Name:** `@noodlestan/conventions-repository`
 
 **Version:** `0.1.0`
 
@@ -18,21 +14,17 @@
 
 **Keywords:**
 
-- repository
-- repository-record
+- tooling
 - scaffold
 - conventions
 
 **Published:** `true`
 
+**Canonical Name:** `@noodlestan/conventions-repository`
+
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose conventions.
-- **Policy input:** `@noodlestan/conventions-conventions` — meta-conventions for package ownership and validation.
 
 **Files:**
 
@@ -40,5 +32,6 @@
 - `README.md`
 - `LICENSE-MIT`
 - `CHANGELOG.md`
+- `templates`
 
 **License:** License: Noodlestan 2026 MIT

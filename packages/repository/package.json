@@ -1,10 +1,9 @@
 {
   "name": "@noodlestan/conventions-repository",
-  "version": "0.1.0",
-  "description": "Conventions for the root repository record, optional project relationship, root guide and resource locations, and consistency across root resources.",
+  "version": "0.2.0",
+  "description": "Conventions for root repository records and relationships, the repository guide, README and license scaffold, planning and knowledge locations, and alignment between root resources.",
   "keywords": [
-    "repository",
-    "repository-record",
+    "tooling",
     "scaffold",
     "conventions"
   ],
@@ -23,14 +22,14 @@
     "art",
     "README.md",
     "LICENSE-MIT",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "templates"
   ],
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
-    "@noodlestan/conventions-conventions": "0.1.0",
-    "@noodlestan/conventions-package": "0.1.0"
+    "@noodlestan/conventions-package": "0.2.0"
   },
   "scripts": {
     "lint": "prettier . -c",

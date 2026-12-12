@@ -1,8 +1,8 @@
 # Conventions: Repository / Root Records
 
-**Purpose:** Make the repository boundary and its optional project relationship discoverable.
+**Purpose:** Make the repository boundary discoverable from its root record.
 
-**Description:** These rules govern root repository records and their relationship to a distinct project record. Repository-record fields remain owned by the repository-record convention; project-record content remains owned by the project convention.
+**Description:** Guidance for the root repository record and its identity metadata. Project-record content remains owned by the project-repository conventions.
 
 ## Convention: Root Repository Record
 
@@ -18,26 +18,6 @@ records/repository.art
 
 ```text
 _records/repository.art
-```
-
-## Convention: Optional Project Relationship
-
-**Summary:** Record a project relationship only when the repository has a distinct project resource.
-
-**Avoid:**
-
-```md
-## Repository: Planning Repository
-
-**Owner:** Project: Planning Repository
-```
-
-**Prefer:**
-
-```md
-## Repository: Planning Repository
-
-**Owner:** Project: Planning Programme
 ```
 
 ## Convention: Repository Record Metadata
