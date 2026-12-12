@@ -1,12 +1,10 @@
 {
   "name": "@noodlestan/conventions-conventions",
-  "version": "0.1.0",
-  "description": "Generic rules for package ownership, dependency composition, authoring shape, and validation.",
+  "version": "0.2.0",
+  "description": "Conventions for keeping convention packages consistently scaffolded and authored, with clear boundaries and relationships.",
   "keywords": [
     "conventions",
-    "authoring",
-    "package-design",
-    "validation"
+    "authoring"
   ],
   "author": "Noodlestan Collective",
   "license": "MIT",
@@ -32,5 +30,8 @@
     "lint": "prettier . -c",
     "lint:fix": "prettier . -c --write",
     "ci": "npm run lint"
+  },
+  "dependencies": {
+    "@noodlestan/conventions-package": "0.2.0"
   }
 }

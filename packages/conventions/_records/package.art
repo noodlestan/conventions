@@ -2,9 +2,9 @@
 
 ## Package: Convention Package Conventions
 
-**Purpose:** Meta-conventions for authoring, composing, scaffolding, and validating convention packages.
+**Purpose:** Keep convention packages coherent, composable, and verifiable.
 
-**Description:** Generic rules for package ownership, dependency composition, authoring shape, and validation.
+**Description:** Conventions for keeping convention packages consistently scaffolded and authored, with clear boundaries and relationships.
 
 **Path:** `packages/conventions/`
 
@@ -16,8 +16,6 @@
 
 - conventions
 - authoring
-- package-design
-- validation
 
 **Published:** `true`
 
@@ -26,8 +24,6 @@
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:** None. This is the root convention package.
 
 **Files:**
 

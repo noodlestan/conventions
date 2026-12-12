@@ -1,34 +1,27 @@
 # Conventions: Convention Packages / Authoring
 
-**Purpose:** Make convention packages predictable to author, read, and consume.
+**Purpose:** Keep each convention unambiguous and directly applicable, supported by effective examples.
 
-**Description:** Package anatomy and writing rules establish a stable entry point, expanded source, and release metadata.
+**Description:** Guidance for framing groups, stating rules, and demonstrating them with examples.
 
-## Convention: Standard Package Anatomy
+## Convention: Group Purpose and Description
 
-**Summary:** Scaffold every package with `_guide.md`, package and deployment records, indexed and expanded art, README, changelog, license, and manifest.
+**Summary:** State the outcome a group delivers in its `Purpose` and the scope it covers in its `Description`, without enumerating its rules.
 
 **Avoid:**
 
-```text
-packages/example/
-  art/index.md
-  package.json
+```md
+**Purpose:** Describe the naming conventions.
+
+**Description:** Naming conventions for fixtures, mocks, function mocks, doubles, and spies.
 ```
 
 **Prefer:**
 
-```text
-packages/example/
-  _guide.md
-  _records/package.art
-  _records/npm-deployment.art
-  art/index.md
-  art/src/example.md
-  README.md
-  CHANGELOG.md
-  LICENSE-MIT
-  package.json
+```md
+**Purpose:** Help readers distinguish real test data from test doubles.
+
+**Description:** Naming conventions for fixtures, mocks, and other test helpers.
 ```
 
 ## Convention: One Convention Outcome
@@ -47,9 +40,9 @@ Rule: Name modules clearly, keep them small, and document every export.
 Rule: Name modules according to their exported responsibility.
 ```
 
-## Convention: Avoid and Prefer Pair
+## Convention: Mandatory Examples
 
-**Summary:** Give each non-absolute convention a minimal `Avoid` example paired with its `Prefer` resolution.
+**Summary:** Give each convention at least one of `Avoid`, `Prefer`, `Forbidden`, or `Required`; `Avoid` and `Forbidden` may repeat. Add a `Note` only when the rationale is obscure.
 
 **Avoid:**
 
@@ -62,19 +55,37 @@ Rule: Prefer explicit dependencies.
 ````md
 Rule: Declare a broader package as a dependency when specialising it.
 
-**Avoid:**
-
-```json
-{ "dependencies": {} }
-```
-````
-
 **Prefer:**
 
 ```json
-{ "dependencies": { "@example/base": "^1.0.0" } }
+{ "dependencies": { "@example/base": "1.0.0" } }
+```
+````
+
+Use `Forbidden` only when no in-place variant is acceptable. Use `Required` when the rule is absolute and positive. Both `Avoid` and `Prefer` are recommended for rules that have acceptable in-place variants. `Avoid` and `Forbidden` may repeat when a rule has distinct counterexamples or bans. Add a `Note` only when the rationale is obscure.
+
+## Convention: Verbatim Index Entry
+
+**Summary:** When the source summary is up to 200 characters, copy it verbatim into the index entry.
+
+**Required:**
+
+```md
+- **No Any Type** – Never use `any` - use `unknown` instead. If that doesn't work, stop! to replan types.
 ```
 
+## Convention: Condensed Index Entry
+
+**Summary:** When a source summary exceeds 200 characters, condense it only enough to fit, keeping its condition, outcome, and exceptions.
+
+**Avoid:**
+
+```md
+- **Function Extraction** – Every top-level reusable function is defined in its own file.
 ```
 
+**Prefer:**
+
+```md
+- **Function Extraction** – Every top-level reusable function is defined in its own file, in `./helpers/` or another module; private ones go in `./private/`. Closure functions and shebang or side-effect scripts are excluded.
 ```

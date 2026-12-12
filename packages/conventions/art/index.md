@@ -1,44 +1,36 @@
 # Conventions: Convention Packages
 
-**Purpose:** Keep convention packages coherent, composable, and verifiable.
+## Conventions: Convention Packages / Scaffold
 
-**Description:** Rules for assigning ownership, declaring dependencies, authoring package content, and validating the complete package resource.
+:READ `./src/scaffold.md` for expanded rules and examples.
 
-## Principles
-
-- Give every rule one owner.
-- Extend or reference existing conventions instead of copying them.
-- Keep generic structure separate from stack-specific policy.
-- Validate the package as a whole before release.
-
-## Conventions: Convention Packages / Ownership
-
-:READ `./src/ownership.md` for expanded rules and examples.
-
-- **Single Rule Owner** – Assign each convention to exactly one package.
-- **Responsibility Boundary** – Split packages by coherent responsibility rather than document size or incidental technology.
-- **Index and Source Agreement** – Keep the index and expanded source documents in one-to-one agreement.
-
-## Conventions: Convention Packages / Composition
-
-:READ `./src/composition.md` for expanded rules and examples.
-
-- **Explicit Extension Dependency** – Declare a broader package when specialising its conventions.
-- **Explicit Reference Dependency** – Link to externally owned convention content without copying it.
-- **No Duplicated Inheritance** – Reject copied rules and duplicate ownership across composed packages.
+- **Package Scaffold Extension** – Extend `@noodlestan/conventions-package` and add only convention-specific requirements without restating its baseline rules.
+- **Index Scope** – Make `art/index.md` a scannable navigation entry point, with package Purpose and Description in the README and Principles in `knowledge/overview.md`.
+- **Sync Dependencies in Record, Manifest and README** – Using the package record as the source of truth, list every direct dependency in `package.json` and every direct or inherited convention in the README Usage section.
 
 ## Conventions: Convention Packages / Authoring
 
 :READ `./src/authoring.md` for expanded rules and examples.
 
-- **Standard Package Anatomy** – Scaffold every package with the required guide, records, content, and metadata files.
-- **One Convention Outcome** – State one observable outcome per convention and put its explanation in the source group.
-- **Avoid and Prefer Pair** – Show the smallest contrasting example for each non-absolute rule.
+- **Group Purpose and Description** – State the outcome a group delivers in its `Purpose` and the scope it covers in its `Description`, without enumerating its rules.
+- **One Convention Outcome** – State one observable outcome per convention and split rules that require separate outcomes.
+- **Mandatory Examples** – Give each convention at least one of `Avoid`, `Prefer`, `Forbidden`, or `Required`; `Avoid` and `Forbidden` may repeat. Add a `Note` only when the rationale is obscure.
+- **Verbatim Index Entry** – When the source summary is up to 200 characters, copy it verbatim into the index entry.
+- **Condensed Index Entry** – When a source summary exceeds 200 characters, condense it only enough to fit, keeping its condition, outcome, and exceptions.
 
-## Conventions: Convention Packages / Validation
+## Conventions: Convention Packages / Boundaries
 
-:READ `./src/validation.md` for expanded rules and examples.
+:READ `./src/boundaries.md` for expanded rules and examples.
 
-- **Complete Resource Validation** – Validate records, layout, references, metadata, and content together.
-- **Policy Separation** – Keep deterministic enforcement in the policy-owning tool or repository.
-- **Missing Policy Request** – Request an authoritative example before encoding an absent required policy.
+- **Single Rule Owner** – Assign every convention to exactly one package and treat that package as its authoritative source.
+- **Responsibility Boundary** – Define package boundaries by a distinct purpose and coherent set of outcomes, not document size or implementation technology.
+- **No Duplicated Inheritance** – Keep inherited rules in their owner and add only new or tighter rules in the depending package.
+- **Convention Dependency Direction** – Point each direct convention dependency from the specialized package to its base or required package.
+- **Policy Separation** – State reader-facing outcomes as conventions; keep tool commands, flags, and enforcement configuration in their owning tool or repository.
+
+## Conventions: Convention Packages / Knowledge
+
+:READ `./src/knowledge.md` for expanded rules and examples.
+
+- **Overview Principles** – Make `knowledge/overview.md` principles synthesize group purposes and clarify their relationships instead of restating each purpose.
+- **Overview Dependencies** – Make `knowledge/overview.md` account for every direct manifest dependency, classified as `Extends` or `Requires`.
