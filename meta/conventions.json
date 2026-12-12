@@ -1,22 +1,9 @@
 [
   {
-    "name": "@noodlestan/conventions-abstract-package",
-    "version": "0.1.0",
-    "description": "Conventions for coherent package boundaries, unit distinctions, dependency semantics, and validation across concrete and non-concrete packages.",
-    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
-  },
-  {
     "name": "@noodlestan/conventions-application",
-    "version": "0.1.0",
-    "description": "Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, and separating application dependencies from workspace tooling.",
-    "dependencies": {
-      "@noodlestan/conventions-knowledge": "0.1.0",
-      "@noodlestan/conventions-license": "0.1.0",
-      "@noodlestan/conventions-npm-manifest": "0.1.0",
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-guide": "0.1.0",
-      "@noodlestan/conventions-readme": "0.1.0"
-    }
+    "version": "0.2.0",
+    "description": "Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, separating application dependencies from workspace tooling, and installing conventions for the chosen package manager.",
+    "dependencies": { "@noodlestan/conventions-package": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-commits",
@@ -26,139 +13,88 @@
   },
   {
     "name": "@noodlestan/conventions-conventions",
-    "version": "0.1.0",
-    "description": "Generic rules for package ownership, dependency composition, authoring shape, and validation.",
-    "dependencies": {}
-  },
-  {
-    "name": "@noodlestan/conventions-guide",
-    "version": "0.1.0",
-    "description": "Conventions for record-derived guide identity, navigation and layout references, workflow references, setup instructions, and focused and completion-level verification.",
-    "dependencies": {
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-repository": "0.1.0",
-      "@noodlestan/conventions-conventions": "0.1.0"
-    }
+    "version": "0.2.0",
+    "description": "Conventions for keeping convention packages consistently scaffolded and authored, with clear boundaries and relationships.",
+    "dependencies": { "@noodlestan/conventions-package": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-jsx",
     "version": "0.0.1",
-    "description": "Reference conventions for JSX, extending TypeScript conventions.",
-    "dependencies": { "@noodlestan/conventions-typescript": "*" }
+    "description": "Conventions for JSX syntax and authoring, extending TypeScript conventions.",
+    "dependencies": { "@noodlestan/conventions-typescript": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-knowledge",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Conventions for knowledge indexes, core documents, design and UX documents, architectural decisions, and reachability.",
-    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
+    "dependencies": {}
   },
   {
     "name": "@noodlestan/conventions-library",
-    "version": "0.1.0",
-    "description": "Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, and recording the runtime constraints consumers can rely on.",
-    "dependencies": {
-      "@noodlestan/conventions-guide": "0.1.0",
-      "@noodlestan/conventions-knowledge": "0.1.0",
-      "@noodlestan/conventions-license": "0.1.0",
-      "@noodlestan/conventions-npm-manifest": "0.1.0",
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-readme": "0.1.0"
-    }
-  },
-  {
-    "name": "@noodlestan/conventions-license",
-    "version": "0.1.0",
-    "description": "Conventions for placing the approved full-text Noodlestan MIT license at a repository root or in a published package.",
-    "dependencies": { "@noodlestan/conventions-conventions": "0.1.0" }
+    "version": "0.2.0",
+    "description": "Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, recording runtime constraints, and installing conventions for the chosen package manager.",
+    "dependencies": { "@noodlestan/conventions-package": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-npm-manifest",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files.",
-    "dependencies": {
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-repository": "0.1.0"
-    }
+    "dependencies": {}
   },
   {
     "name": "@noodlestan/conventions-package",
-    "version": "0.1.0",
-    "description": "Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.",
-    "dependencies": { "@noodlestan/conventions-abstract-package": "0.1.0" }
+    "version": "0.2.0",
+    "description": "Conventions for package record identity and purpose, required root resources, the mandatory knowledge core, and package-local guide and README templates.",
+    "dependencies": { "@noodlestan/conventions-knowledge": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-project-package",
-    "version": "0.1.0",
-    "description": "Conventions for identifying a package as a project-owned resource, recording project ownership and relationship, project-package path and lifecycle metadata, and distinguishing project context from application or library behavior.",
+    "version": "0.2.0",
+    "description": "NPM-specific conventions for project-package ownership, relationships, location, lifecycle and scaffold, while separating project context from application or library behavior.",
     "dependencies": {
-      "@noodlestan/conventions-application": "0.1.0",
-      "@noodlestan/conventions-conventions": "0.1.0",
-      "@noodlestan/conventions-guide": "0.1.0",
-      "@noodlestan/conventions-license": "0.1.0",
-      "@noodlestan/conventions-library": "0.1.0",
-      "@noodlestan/conventions-npm-manifest": "0.1.0",
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-readme": "0.1.0",
-      "@noodlestan/conventions-repository": "0.1.0"
+      "@noodlestan/conventions-npm-manifest": "0.2.0",
+      "@noodlestan/conventions-package": "0.2.0"
     }
   },
   {
-    "name": "@noodlestan/conventions-project-repo",
-    "version": "0.1.0",
-    "description": "Conventions for identifying a repository as a project's implementation or planning home, recording project/repository ownership and relationship, root project and repository resource integration, and project-level lifecycle and planning boundaries.",
+    "name": "@noodlestan/conventions-project-repository",
+    "version": "0.2.0",
+    "description": "NPM-specific conventions for a project repository's identity, root scaffold and resources, project/repository relationships, and project-level lifecycle and planning boundaries.",
     "dependencies": {
-      "@noodlestan/conventions-application": "0.1.0",
-      "@noodlestan/conventions-conventions": "0.1.0",
-      "@noodlestan/conventions-guide": "0.1.0",
-      "@noodlestan/conventions-knowledge": "0.1.0",
-      "@noodlestan/conventions-library": "0.1.0",
-      "@noodlestan/conventions-license": "0.1.0",
-      "@noodlestan/conventions-npm-manifest": "0.1.0",
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-project-package": "0.1.0",
-      "@noodlestan/conventions-repository": "0.1.0"
-    }
-  },
-  {
-    "name": "@noodlestan/conventions-readme",
-    "version": "0.1.0",
-    "description": "Rules for README identity, record-derived purpose and description, adoption and contents, authoritative links, development, and license presentation.",
-    "dependencies": {
-      "@noodlestan/conventions-package": "0.1.0",
-      "@noodlestan/conventions-repository": "0.1.0"
+      "@noodlestan/conventions-knowledge": "0.2.0",
+      "@noodlestan/conventions-npm-manifest": "0.2.0",
+      "@noodlestan/conventions-package": "0.2.0",
+      "@noodlestan/conventions-repository": "0.2.0"
     }
   },
   {
     "name": "@noodlestan/conventions-repository",
-    "version": "0.1.0",
-    "description": "Conventions for the root repository record, optional project relationship, root guide and resource locations, and consistency across root resources.",
-    "dependencies": {
-      "@noodlestan/conventions-conventions": "0.1.0",
-      "@noodlestan/conventions-package": "0.1.0"
-    }
+    "version": "0.2.0",
+    "description": "Conventions for root repository records and relationships, the repository guide, README and license scaffold, planning and knowledge locations, and alignment between root resources.",
+    "dependencies": { "@noodlestan/conventions-package": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-scss",
     "version": "0.0.1",
-    "description": "Reference conventions for SCSS.",
+    "description": "Conventions for SCSS structure, naming, layers, and design tokens.",
     "dependencies": {}
   },
   {
     "name": "@noodlestan/conventions-solidjs",
     "version": "0.0.1",
-    "description": "Reference conventions for SolidJS, extending JSX conventions.",
-    "dependencies": { "@noodlestan/conventions-jsx": "*" }
+    "description": "Conventions for SolidJS, extending JSX conventions.",
+    "dependencies": { "@noodlestan/conventions-jsx": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-typescript",
     "version": "0.1.0",
-    "description": "Reference conventions for TypeScript.",
+    "description": "Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.",
     "dependencies": {}
   },
   {
-    "name": "@noodlestan/conventions-unit-tests",
-    "version": "0.1.0",
-    "description": "Reference conventions for unit tests, extending TypeScript conventions.",
-    "dependencies": { "@noodlestan/conventions-typescript": "*" }
+    "name": "@noodlestan/conventions-typescript-testing",
+    "version": "0.2.0",
+    "description": "Conventions for TypeScript testing, extending TypeScript conventions.",
+    "dependencies": { "@noodlestan/conventions-typescript": "0.2.0" }
   }
 ]
