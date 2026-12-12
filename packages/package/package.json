@@ -1,10 +1,10 @@
 {
   "name": "@noodlestan/conventions-package",
-  "version": "0.1.0",
-  "description": "Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.",
+  "version": "0.2.0",
+  "description": "Conventions for package record identity and purpose, required root resources, the mandatory knowledge core, and package-local guide and README templates.",
   "keywords": [
-    "package",
-    "package-record",
+    "tooling",
+    "scaffold",
     "conventions"
   ],
   "author": "Noodlestan Collective",
@@ -22,13 +22,14 @@
     "art",
     "README.md",
     "LICENSE-MIT",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "templates"
   ],
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
-    "@noodlestan/conventions-abstract-package": "0.1.0"
+    "@noodlestan/conventions-knowledge": "0.2.0"
   },
   "scripts": {
     "lint": "prettier . -c",

@@ -1,37 +1,50 @@
-# Conventions: Package
+# Package Conventions
 
-Concrete package-record conventions for naming and describing package-shaped
-units.
+Conventions for package record identity and purpose, required root resources, the mandatory knowledge core, and package-local guide and README templates.
 
 ## Recommended Reading
 
-Agents SHOULD scan these files when creating or maintaining a concrete package:
+Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
-- `art/index.md` — the package entry point and rule index.
-- `art/src/package-record.md` — package record identity and authoritative fields.
-- `_records/package.art` — this package's own package record.
+- `_guide.md` — this file: package overview, layout, and operating instructions.
+- `art/index.md` — conventions index.
 
 ## Package Layout
 
 ```
-_guide.md                    — package overview and layout
-_records/                    — package and deployment records
-art/index.md                 — terse convention index
-art/src/{group}.md           — expanded convention groups
-README.md                    — consumer installation and usage
-CHANGELOG.md                 — released versions
-LICENSE-MIT                 — package license
-package.json                — package metadata
+_records/  — package records
+art/       — conventions
+art/src/   — conventions modules
 ```
 
 ## Records Management
 
+Records are co-located with the resources they describe in `_records/` directories:
+
 - **Package:** `_records/package.art`
 - **Deployment:** `_records/npm-deployment.art`
 
-## Operating Instructions: Verification
+## Operating Instructions
+
+### Operating Instructions: Setting Up
+
+Run from the repository root:
+
+```bash
+npm ci
+```
+
+### Operating Instructions: Verifying Step
 
 Run from this package directory:
+
+```bash
+npm run lint
+```
+
+### Operating Instructions: Verifying Completion
+
+Run from the repository root:
 
 ```bash
 npm run ci

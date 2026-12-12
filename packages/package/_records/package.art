@@ -2,15 +2,11 @@
 
 ## Package: Package Conventions
 
-**Name:** `package`
+**Purpose:** Define the concrete package record and baseline package scaffold.
 
-**Purpose:** Define the concrete package record required for package identity and purpose.
-
-**Description:** Conventions for creating and maintaining `{package}/_records/package.art`, including its package name, canonical name, authoritative purpose, description, and extension dependency.
+**Description:** Conventions for package record identity and purpose, required root resources, the mandatory knowledge core, and package-local guide and README templates.
 
 **Path:** `packages/package/`
-
-**Canonical Name:** `@noodlestan/conventions-package`
 
 **Version:** `0.1.0`
 
@@ -18,19 +14,17 @@
 
 **Keywords:**
 
-- package
-- package-record
+- tooling
+- scaffold
 - conventions
 
 **Published:** `true`
 
+**Canonical Name:** `@noodlestan/conventions-package`
+
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-abstract-package` — abstract package shape and composition.
 
 **Files:**
 
@@ -38,5 +32,6 @@
 - `README.md`
 - `LICENSE-MIT`
 - `CHANGELOG.md`
+- `templates`
 
 **License:** License: Noodlestan 2026 MIT

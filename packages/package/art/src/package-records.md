@@ -1,8 +1,8 @@
-# Conventions: Package / Package Record
+# Conventions: Package / Package Records
 
 **Purpose:** Make each concrete package's identity and purpose explicit in its package record.
 
-**Description:** These rules govern only `{package}/_records/package.art`; README, guide, license, manifest, and application or library rules remain owned by their respective conventions.
+**Description:** These rules govern only `{package}/_records/package.art`; scaffold, guide, and README requirements are covered by separate groups, while license, manifest, and package-type policies remain with their respective owners.
 
 ## Convention: Package Record Presence
 
@@ -22,12 +22,12 @@ packages/example/_records/package.art
 
 ## Convention: Package Identity
 
-**Summary:** Record the package name and canonical name in the package record.
+**Summary:** Record the canonical name; derive the package name from the text after the record kind heading.
 
 **Avoid:**
 
 ```md
-## Package: Example
+## Module
 
 **Canonical Name:** `@scope/example`
 ```
@@ -36,8 +36,6 @@ packages/example/_records/package.art
 
 ```md
 ## Package: Example
-
-**Name:** `example`
 
 **Canonical Name:** `@scope/example`
 ```
@@ -62,22 +60,4 @@ packages/example/_records/package.art
 **Purpose:** Define example package records.
 
 **Description:** Records package identity and purpose.
-```
-
-## Convention: Abstract Package Extension
-
-**Summary:** Declare `@noodlestan/conventions-abstract-package` as the package convention's extension dependency.
-
-**Avoid:**
-
-```md
-**Dependencies:** None.
-```
-
-**Prefer:**
-
-```md
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-abstract-package`
 ```
