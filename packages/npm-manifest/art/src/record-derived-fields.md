@@ -1,8 +1,8 @@
 # Conventions: NPM Manifest / Record-Derived Fields
 
-**Purpose:** Keep root and package manifest identity and descriptions reproducible from the authoritative record.
+**Purpose:** Make manifest identity, descriptions, and published files traceable to their authoritative records.
 
-**Description:** Rules for copying repository and package record identity and description fields into manifest fields.
+**Description:** Guidance for identity, description, and file fields derived from repository and package records.
 
 ## Convention: Root Identity
 
@@ -91,4 +91,23 @@
 {
   "description": "Parses context files and art modules into structured representations."
 }
+```
+
+## Convention: Published Files
+
+**Summary:** Copy the package record's `Files` list verbatim into the manifest's `files` array.
+
+**Avoid:**
+
+```json
+{
+  "files": ["src", "test", "scripts", "dist"]
+}
+```
+
+**Prefer:**
+
+```text
+record Files: art, README.md, LICENSE-MIT, CHANGELOG.md
+manifest:     "files": ["art", "README.md", "LICENSE-MIT", "CHANGELOG.md"]
 ```

@@ -1,11 +1,10 @@
 {
   "name": "@noodlestan/conventions-npm-manifest",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files.",
   "keywords": [
-    "npm",
-    "package-json",
-    "manifest",
+    "tooling",
+    "scaffold",
     "conventions"
   ],
   "author": "Noodlestan Collective",
@@ -33,8 +32,5 @@
     "lint:fix": "prettier . -c --write",
     "ci": "npm run lint"
   },
-  "dependencies": {
-    "@noodlestan/conventions-package": "0.1.0",
-    "@noodlestan/conventions-repository": "0.1.0"
-  }
+  "dependencies": {}
 }

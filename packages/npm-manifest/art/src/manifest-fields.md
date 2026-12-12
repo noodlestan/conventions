@@ -2,7 +2,7 @@
 
 **Purpose:** Apply the Ops manifest policy consistently to repository roots and public packages.
 
-**Description:** Rules for root and package field placement, canonical key order, dependency declaration and pinning, and required published files.
+**Description:** Guidance for the manifest fields governed by external policy.
 
 ## Convention: Root Versus Package Fields
 
@@ -107,5 +107,28 @@ Commons Peer validates that every dependency named by a record's dependency sets
 {
   "name": "@art-md/parser",
   "files": ["src", "dist", "README.md", "LICENSE-MIT", "CHANGELOG.md"]
+}
+```
+
+## Convention: Compatibility Fields
+
+**Summary:** Declare runtime constraints in `engines` and framework requirements in `peerDependencies`.
+
+**Avoid:**
+
+```md
+Supports modern environments.
+```
+
+**Prefer:**
+
+```json
+{
+  "engines": {
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "solid-js": "^1.9.17"
+  }
 }
 ```

@@ -1,44 +1,50 @@
-# Conventions: NPM Manifest
+# NPM Manifest Conventions
 
-NPM-specific rules for producing `package.json` files from repository and
-package records.
-
-This package owns manifest authoring rules. Commons Peer owns deterministic
-validation of record, manifest, and dependency-set consistency.
+NPM-specific conventions for record-derived identity and descriptions, root and package field placement, key order, dependency pinning, and required published files.
 
 ## Recommended Reading
 
-Agents SHOULD scan these files when creating or reviewing a manifest:
+Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
-- `art/index.md` — the package entry point and rule index.
-- `art/src/record-derived-fields.md` — authoritative record-to-manifest values.
-- `art/src/manifest-fields.md` — field placement, key order, dependencies, and
-  published files.
-- `_records/package.art` — this package's identity and dependencies.
-- `$OPS/knowledge/design/npm-manifests.md` — authoritative field, ordering, and
-  pinning policy.
+- `_guide.md` — this file: package overview, layout, and operating instructions.
+- `art/index.md` — conventions index.
 
 ## Package Layout
 
 ```
-_guide.md                    — package overview and layout
-_records/                    — package and deployment records
-art/index.md                 — terse convention index
-art/src/{group}.md           — expanded convention groups
-README.md                    — consumer installation and usage
-CHANGELOG.md                 — released versions
-LICENSE-MIT                  — package license
-package.json                 — package metadata
+_records/  — package records
+art/       — conventions
+art/src/   — conventions modules
 ```
 
 ## Records Management
 
+Records are co-located with the resources they describe in `_records/` directories:
+
 - **Package:** `_records/package.art`
 - **Deployment:** `_records/npm-deployment.art`
 
-## Operating Instructions: Verification
+## Operating Instructions
+
+### Operating Instructions: Setting Up
+
+Run from the repository root:
+
+```bash
+npm ci
+```
+
+### Operating Instructions: Verifying Step
 
 Run from this package directory:
+
+```bash
+npm run lint
+```
+
+### Operating Instructions: Verifying Completion
+
+Run from the repository root:
 
 ```bash
 npm run ci
