@@ -2,7 +2,7 @@
 
 **Purpose:** Improve readability by making nested data structures and returned values explicit.
 
-**Description:** Conventions that expand complex structures so their shape and value relationships remain easy to scan and understand.
+**Description:** Guidance for keeping nested data and returned values easy to understand.
 
 ## Convention: Expand Multi-Level Literals
 

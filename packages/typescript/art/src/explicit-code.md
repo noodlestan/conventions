@@ -2,7 +2,7 @@
 
 **Purpose:** Improve readability by making code intent and semantics explicit.
 
-**Description:** Naming and declaration conventions that reduce ambiguity, expose meaning directly in the code, and avoid shorthand or syntactic patterns that obscure what the code does.
+**Description:** Guidance for making code intent and semantics explicit.
 
 ## Convention: Verb Function Names
 

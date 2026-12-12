@@ -2,7 +2,7 @@
 
 **Purpose:** Make the filesystem structure reflect the module structure and make module boundaries explicit.
 
-**Description:** Conventions for organising directories, files, types, constants, and imports so that module ownership, public APIs, and private implementation boundaries are immediately visible.
+**Description:** Guidance for making module ownership and public/private boundaries visible in the filesystem.
 
 ## Convention: Directory Module Structure
 

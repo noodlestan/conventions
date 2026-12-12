@@ -1,11 +1,36 @@
 # CHANGELOG
 
+## 0.2.0
+
+### Changed
+
+- **Filesystem** – Description rewritten as scope-level guidance.
+- **Strict Code** – Description rewritten as scope-level guidance.
+- **Explicit Code** – Description rewritten as scope-level guidance.
+- **Types** – Description rewritten as scope-level guidance.
+- **Flat Code** – Description rewritten as scope-level guidance.
+- **Literals** – Description rewritten as scope-level guidance.
+- **Control Flow** – Description rewritten as scope-level guidance.
+
+### Documented
+
+- **Knowledge:** Added the knowledge index and overview.
+- **Overview:** Principles state concise guidance grounded in the package conventions.
+
 ## 0.1.0
 
 ### Changed
 
-- Amended `No Abbreviations`, `Constants Location`, `All Caps Constants`, `Verb Function Names`, `Function Extraction`, `No Nested Type Declarations`.
-- Clarified `Types Location`, `No Function Calls in Literals`, `No Multi-Line Nested Declarations`, `Functions over Arrows`.
+- **Explicit Code / No Abbreviations** – Amended.
+- **Filesystem / Constants Location** – Amended.
+- **Explicit Code / All Caps Constants** – Amended.
+- **Explicit Code / Verb Function Names** – Amended.
+- **Filesystem / Function Extraction** – Amended.
+- **Types / No Nested Type Declarations** – Amended.
+- **Filesystem / Types Location** – Clarified.
+- **Flat Code / No Function Calls in Literals** – Clarified.
+- **Flat Code / No Multi-Line Nested Declarations** – Clarified.
+- **Explicit Code / Functions over Arrows** – Clarified.
 
 ## 0.0.3
 
@@ -22,14 +47,13 @@
 
 ### Added
 
-- **Index** – `art/index.md`.
-- **Typescript / Filesystem** – Make the filesystem structure reflect the module structure and make module boundaries explicit.
-- **Typescript / Strict Code** – Reduce ambiguity and prevent unsafe assumptions in TypeScript code.
-- **Typescript / Explicit Code** – Improve readability by keeping code visually flat and making complexity explicit.
-- **Typescript / Types** – Reduce unnecessary variation, make type structure predictable, and improve readability.
-- **Typescript / Flat Code** – Improve readability by keeping code visually flat and making complexity explicit.
-- **Typescript / Literals** – Improve readability by making nested data structures and returned values explicit.
-- **Typescript / Control Flow** – Improve readability and make control-flow complexity more visible.
+- **Filesystem** – Make the filesystem structure reflect the module structure and make module boundaries explicit.
+- **Strict Code** – Reduce ambiguity and prevent unsafe assumptions in TypeScript code.
+- **Explicit Code** – Improve readability by keeping code visually flat and making complexity explicit.
+- **Types** – Reduce unnecessary variation, make type structure predictable, and improve readability.
+- **Flat Code** – Improve readability by keeping code visually flat and making complexity explicit.
+- **Literals** – Improve readability by making nested data structures and returned values explicit.
+- **Control Flow** – Improve readability and make control-flow complexity more visible.
 
 ## 0.0.1
 

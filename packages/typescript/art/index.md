@@ -1,17 +1,5 @@
 # Conventions: Typescript
 
-**Purpose:** Reduce variation and drift while improving readability, exposing complexity, and forcing its decomposition.
-
-**Description:** Conventions that make code predictable and easy to scan, minimise variation in how concepts and operations are expressed, and keep complexity visible so it can be understood and decomposed rather than hidden in syntax or structure.
-
-## Principles
-
-- Make complexity visible rather than hiding it in syntax or structure.
-- Decompose complexity into smaller, named, semantic parts.
-- Minimise variation in how similar concepts and operations are expressed.
-- Make intent, semantics, and relationships explicit in the code.
-- Decrease cognitive load by keeping code predictable, flat, and easy to scan.
-
 ## Conventions: Typescript / Filesystem
 
 :READ `./src/filesystem.md` for expanded rules and examples.

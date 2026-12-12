@@ -2,7 +2,7 @@
 
 **Purpose:** Improve readability by keeping code visually flat and making complexity explicit.
 
-**Description:** Conventions that prevent nesting, dense expressions, and multi-line syntactic structures from hiding control flow or relationships between values.
+**Description:** Guidance for exposing structure and relationships through visually flat code.
 
 ## Convention: No Complex Inline Types
 

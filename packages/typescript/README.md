@@ -1,6 +1,10 @@
 # @noodlestan/conventions-typescript
 
-TypeScript conventions part of the Noodlestan conventions package.
+> Standardize TypeScript source code across projects.
+
+Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.
+
+This package is part of the [Noodlestan Conventions](https://conventions.noodlestan.org) project.
 
 ## Installation
 
@@ -10,7 +14,29 @@ npm install @noodlestan/conventions-typescript
 
 ## Usage
 
-This package provides convention references for TypeScript.
+Add the following to your project's agent instructions entry point, typically `AGENTS.md` or `_guide.md` when using [Art Domains](https://art-domains.noodlestan.org) agent harness.
+
+```md
+## Conventions
+
+This repository follows strict conventions.
+
+Read the convention indexes listed below and follow them when planning and executing work.
+
+- `./node_modules/@noodlestan/conventions-typescript/art/index.md` — TypeScript conventions.
+
+In case of ambiguity or conflict applying conventions, follow links from the convention indexes to extended convention files and read the examples there for what to follow and what to avoid.
+```
+
+## Development
+
+Make sure you read the [Noodlestan Conventions README](../../README.md) first.
+
+### Scripts
+
+- **$** `npm run lint` — Check formatting, lint, and type check
+- **$** `npm run lint:fix` — Fix formatting and lint issues
+- **$** `npm run ci` — Run CI pipeline
 
 ## License
 

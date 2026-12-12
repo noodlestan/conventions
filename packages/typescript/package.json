@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/conventions-typescript",
-  "version": "0.1.0",
-  "description": "Reference conventions for TypeScript.",
+  "version": "0.2.0",
+  "description": "Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.",
   "keywords": [
     "typescript",
     "conventions",
@@ -31,5 +31,6 @@
     "lint": "prettier . -c",
     "lint:fix": "prettier . -c --write",
     "ci": "npm run lint"
-  }
+  },
+  "dependencies": {}
 }

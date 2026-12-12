@@ -2,7 +2,7 @@
 
 **Purpose:** Improve readability and make control-flow complexity more visible.
 
-**Description:** Define conventions that keep branching, nesting, and alternative execution paths explicit and easy to scan.
+**Description:** Guidance for making execution paths easy to follow.
 
 ## Convention: Always Block If/Else
 

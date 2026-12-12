@@ -2,13 +2,13 @@
 
 ## Package: TypeScript Conventions
 
-**Purpose:** TypeScript language and project conventions.
+**Purpose:** Standardize TypeScript source code across projects.
 
-**Description:** Reference conventions for TypeScript.
+**Description:** Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.
 
 **Path:** `packages/typescript/`
 
-**Version:** `0.1.0`
+**Version:** `0.1.1`
 
 **Private:** `false`
 
