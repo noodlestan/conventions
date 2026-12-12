@@ -8,8 +8,6 @@
 
 **Path:** `packages/commits/`
 
-**Canonical Name:** `@noodlestan/conventions-commits`
-
 **Version:** `0.0.1`
 
 **Private:** `false`
@@ -21,6 +19,8 @@
 - style-guide
 
 **Published:** `true`
+
+**Canonical Name:** `@noodlestan/conventions-commits`
 
 **Language:** Markdown
 

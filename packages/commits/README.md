@@ -1,6 +1,10 @@
 # @noodlestan/conventions-commits
 
-Commits conventions part of the Noodlestan conventions package.
+> Distribute commit conventions to Noodlestan projects.
+
+Commit conventions for Noodlestan.
+
+This package is part of the [Noodlestan Conventions](https://conventions.noodlestan.org) project.
 
 ## Installation
 
@@ -10,7 +14,31 @@ npm install @noodlestan/conventions-commits
 
 ## Usage
 
-This package provides conventions for commits.
+Add the following to your project's agent instructions entry point, typically `AGENTS.md` or `_guide.md` when using [Art Domains](https://art-domains.noodlestan.org) agent harness.
+
+```md
+## Conventions
+
+This repository follows strict conventions.
+
+Read the convention entry points listed below and follow them when planning and executing work.
+
+The following conventions apply to this package:
+
+- `./node_modules/@noodlestan/conventions-commits/art/commits.art` — Commits conventions.
+
+In case of ambiguity or conflict applying conventions, follow links from the convention indexes to extended convention files and read the examples there for what to follow and what to avoid.
+```
+
+## Development
+
+Make sure you read the [Noodlestan Conventions README](../../README.md) first.
+
+### Scripts
+
+- **$** `npm run lint` — Check package formatting and conventions
+- **$** `npm run lint:fix` — Fix package formatting issues
+- **$** `npm run ci` — Run package CI checks
 
 ## License
 
