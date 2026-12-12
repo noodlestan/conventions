@@ -1,12 +1,10 @@
 {
   "name": "@noodlestan/conventions-project-package",
-  "version": "0.1.0",
-  "description": "Conventions for identifying a package as a project-owned resource, recording project ownership and relationship, project-package path and lifecycle metadata, and distinguishing project context from application or library behavior.",
+  "version": "0.2.0",
+  "description": "NPM-specific conventions for project-package ownership, relationships, location, lifecycle and scaffold, while separating project context from application or library behavior.",
   "keywords": [
-    "project",
-    "package",
-    "ownership",
-    "lifecycle",
+    "tooling",
+    "scaffold",
     "conventions"
   ],
   "author": "Noodlestan Collective",
@@ -24,21 +22,15 @@
     "art",
     "README.md",
     "LICENSE-MIT",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "templates"
   ],
   "engines": {
     "node": ">=22"
   },
   "dependencies": {
-    "@noodlestan/conventions-application": "0.1.0",
-    "@noodlestan/conventions-conventions": "0.1.0",
-    "@noodlestan/conventions-guide": "0.1.0",
-    "@noodlestan/conventions-license": "0.1.0",
-    "@noodlestan/conventions-library": "0.1.0",
-    "@noodlestan/conventions-npm-manifest": "0.1.0",
-    "@noodlestan/conventions-package": "0.1.0",
-    "@noodlestan/conventions-readme": "0.1.0",
-    "@noodlestan/conventions-repository": "0.1.0"
+    "@noodlestan/conventions-npm-manifest": "0.2.0",
+    "@noodlestan/conventions-package": "0.2.0"
   },
   "scripts": {
     "lint": "prettier . -c",

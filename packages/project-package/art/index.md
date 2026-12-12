@@ -1,40 +1,30 @@
 # Conventions: Project Package
 
-**Purpose:** Keep project-owned packages traceable to their project while preserving separate package-type behavior.
+## Conventions: Project Package / Project Context
 
-**Description:** Project-package rules for ownership and relationships, package location and integration, lifecycle and planning metadata, and the boundary between project context and application or library policy.
+:READ `./src/project-context.md` for expanded rules and examples.
 
-## Principles
+- **Project Owner** – Identify the owning project in the package record with an explicit `Owner: Project: {name}` field.
+- **Project Path** – Record the package path relative to the owning project in the package record's `Path` field.
+- **Lifecycle Metadata** – Record whether the project package is published and private in the package record.
+- **Planning Ownership** – State whether package work is planned in the project backlog or a package-local backlog.
+- **Behavior Boundary** – Leave application and library behavior rules to their owning packages; keep only project context here.
 
-- A project package is a resource of its owning project, not an independently owned package.
-- Project and repository relationships are recorded where authoritative project records can resolve them.
-- Location and lifecycle metadata make package integration and maintenance observable.
-- Application and library conventions describe behavior; project-package conventions describe ownership context.
-- Generic package, repository, guide, README, license, manifest, application, and library rules remain owned by referenced packages.
+## Conventions: Project Package / Scaffold
 
-## Conventions: Project Package / Ownership
+:READ `./src/scaffold.md` for expanded rules and examples.
 
-:READ `./src/ownership.md` for expanded rules and examples.
+- **Project Package Root Resources** – Keep the package's record, guide, README, license, and knowledge core at its recorded `Path`.
+- **Project Package Templates** – Start project-package guides and READMEs from this package's templates, replacing placeholders with the package's project context.
 
-- **Project Owner** – Identify the owning project in the package record.
-- **Project Relationship** – Record the repository or namespace relationship when the owning project defines one.
+## Conventions: Project Package / Guide
 
-## Conventions: Project Package / Location
+:READ `./src/guide.md` for expanded rules and examples.
 
-:READ `./src/location.md` for expanded rules and examples.
+- **Project Owner in Guide** – Name the owning project in the package guide's Records Management section.
 
-- **Project Package Path** – Record the package path relative to the owning project or repository.
-- **Project Integration** – Keep the package guide and record reachable from the owning project resources.
+## Conventions: Project Package / README
 
-## Conventions: Project Package / Lifecycle
+:READ `./src/readme.md` for expanded rules and examples.
 
-:READ `./src/lifecycle.md` for expanded rules and examples.
-
-- **Lifecycle Metadata** – Record publication and privacy state for the project package.
-- **Planning Ownership** – State whether package planning belongs to the project or package-local planning resources.
-
-## Conventions: Project Package / Behavior
-
-:READ `./src/behavior.md` for expanded rules and examples.
-
-- **Behavior Composition** – Apply application or library conventions according to package behavior, not project ownership.
+- **Project Link** – Link the owning project from the package README introduction.
