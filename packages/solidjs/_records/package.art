@@ -4,11 +4,11 @@
 
 **Purpose:** SolidJS-specific conventions.
 
-**Description:** Reference conventions for SolidJS, extending JSX conventions.
+**Description:** Conventions for SolidJS, extending JSX conventions.
 
 **Path:** `packages/solidjs/`
 
-**Version:** `0.0.1`
+**Version:** `0.0.2`
 
 **Private:** `false`
 

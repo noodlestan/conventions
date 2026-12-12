@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/conventions-solidjs",
-  "version": "0.0.1",
-  "description": "Reference conventions for SolidJS, extending JSX conventions.",
+  "version": "0.2.0",
+  "description": "Conventions for SolidJS, extending JSX conventions.",
   "keywords": [
     "solidjs",
     "typescript",
@@ -34,6 +34,6 @@
     "ci": "npm run lint"
   },
   "dependencies": {
-    "@noodlestan/conventions-jsx": "*"
+    "@noodlestan/conventions-jsx": "0.2.0"
   }
 }

@@ -1,21 +1,20 @@
-# Conventions: SolidJS
+# SolidJS Conventions
 
-SolidJS-specific conventions.
+Conventions for SolidJS, extending JSX conventions.
 
 ## Recommended Reading
 
-Agents SHOULD scan these files for definitions and resource locations when faced with uncertainty or ambiguity that may result from missing resources.
+Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
-- `_guide.md` — this package overview, layout, and agent interactions.
-- `art/solid-js.md` — the SolidJS convention content.
+- `_guide.md` — this file: package overview, layout, and operating instructions.
+- `art/index.md` — conventions index.
 
 ## Package Layout
 
 ```
-_guide.md           — this file
-_records/           — records (package, npm deployment)
-art/                — convention content
-CHANGELOG.md        — changelog
+_records/  — package records
+art/       — conventions
+art/src/   — conventions modules
 ```
 
 ## Records Management
@@ -25,29 +24,28 @@ Records are co-located with the resources they describe in `_records/` directori
 - **Package:** `_records/package.art`
 - **Deployment:** `_records/npm-deployment.art`
 
-## Knowledge References
-
-This package maintains its convention content in `art/solid-js.md`.
-
 ## Operating Instructions
 
 ### Operating Instructions: Setting Up
 
-**Instructions:**
-
-Run from the repository root (monorepo):
+Run from the repository root:
 
 ```bash
-npm ci # to install dependencies.
+npm ci
 ```
 
 ### Operating Instructions: Verifying Step
 
-**Instructions:**
-
 Run from this package directory:
 
 ```bash
-npm run lint:fix # to fix formatting issues automatically
-npm run lint # to report other issues (prettier, eslint, tsc --noEmit)
+npm run lint
+```
+
+### Operating Instructions: Verifying Completion
+
+Run from the repository root:
+
+```bash
+npm run ci
 ```

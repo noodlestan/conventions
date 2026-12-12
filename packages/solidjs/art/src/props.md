@@ -1,14 +1,18 @@
 # Conventions: SolidJS / Props
 
+**Purpose:** Make component prop contracts clear to callers and to the compiler.
+
+**Description:** Guidance for prop typing, defaults, and child-content contracts.
+
 ## Convention: Default Props Pattern
 
-**Summary:** Optional props with defaults MUST be declared using `PickRequired<Props, 'key'>` in a `defaultProps` const and accessed via `() => props.key ?? defaultProps.key`.
+**Summary:** Optional props with defaults MUST be declared using `PickRequired<Props, 'value'>` in a `defaultProps` const and accessed via `() => props.value ?? defaultProps.value`.
 
 **Avoid:**
 
 ```tsx
 const MyComponent = (props: Props) => {
-  const value = props.value || 'default';
+  const value = () => props.value ?? 'default';
 };
 ```
 
@@ -30,24 +34,13 @@ const MyComponent = (props: Props) => {
 
 ## Convention: Parent Component Type
 
-**Summary:** Components accepting children MUST use `ParentComponent<Props>` and split `'children'` from `PROP_KEYS`.
+**Summary:** Components accepting children MUST use `ParentComponent<Props>`.
 
-**Avoid:**
-
-```tsx
-const MyComponent: Component<Props> = props => {
-  const keys = Object.keys(props);
-};
-```
-
-**Prefer:**
+**Required:**
 
 ```tsx
-const PROP_KEYS = ['value', 'label'] as const;
-
 const MyComponent: ParentComponent<Props> = props => {
   // props.children is available
-  const otherKeys = PROP_KEYS;
 };
 ```
 
