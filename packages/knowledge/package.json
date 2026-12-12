@@ -1,12 +1,11 @@
 {
   "name": "@noodlestan/conventions-knowledge",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Conventions for knowledge indexes, core documents, design and UX documents, architectural decisions, and reachability.",
   "keywords": [
     "knowledge",
     "documentation",
     "architecture",
-    "ux",
     "conventions"
   ],
   "author": "Noodlestan Collective",
@@ -29,9 +28,7 @@
   "engines": {
     "node": ">=22"
   },
-  "dependencies": {
-    "@noodlestan/conventions-conventions": "0.1.0"
-  },
+  "dependencies": {},
   "scripts": {
     "lint": "prettier . -c",
     "lint:fix": "prettier . -c --write",

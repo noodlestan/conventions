@@ -1,12 +1,12 @@
 # Conventions: Knowledge / Core Documents
 
-**Purpose:** Separate orientation, component inventory, and durable constraints into complementary core documents.
+**Purpose:** Separate orientation, inventory, constraints, and consumption into complementary core documents.
 
-**Description:** Overview, components, and principles recur across observed knowledge sets because each answers a different reader question without replacing the others.
+**Description:** Guidance for the recurring core documents and the reader question each answers.
 
 ## Convention: Overview Orientation
 
-**Summary:** Use an overview to orient readers to purpose, definitions, boundaries, and use cases.
+**Summary:** Use `knowledge/overview.md` to orient readers to purpose, definitions, boundaries, and use cases.
 
 **Avoid:**
 
@@ -32,7 +32,7 @@ The system has several parts.
 
 ## Convention: Component Inventory
 
-**Summary:** Use components to identify responsibilities, relationships, and package links.
+**Summary:** Use `knowledge/components.md` to identify component responsibilities, relationships, and package links.
 
 **Avoid:**
 
@@ -59,7 +59,7 @@ The system has several parts.
 
 ## Convention: Durable Principles
 
-**Summary:** Use principles to state constraints that persist across implementations.
+**Summary:** Use `knowledge/principles.md` to state constraints that persist across implementations.
 
 **Avoid:**
 
@@ -78,3 +78,27 @@ Use the current implementation.
 
 Components communicate through named contracts.
 ```
+
+## Convention: Consumer Inventory
+
+**Summary:** Use `knowledge/consumers.md` to identify who relies on the knowledge set and how they use it.
+
+**Avoid:**
+
+```md
+# Consumers
+
+This package is used widely.
+```
+
+**Prefer:**
+
+```md
+# Consumers
+
+## Parser Team
+
+Reads design documents before changing the token contract.
+```
+
+**Note:** Consumers are optional; add the document when the audience or integration surface is not obvious from the overview.

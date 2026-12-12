@@ -8,8 +8,6 @@
 
 **Path:** `packages/knowledge/`
 
-**Canonical Name:** `@noodlestan/conventions-knowledge`
-
 **Version:** `0.1.0`
 
 **Private:** `false`
@@ -19,18 +17,15 @@
 - knowledge
 - documentation
 - architecture
-- ux
 - conventions
 
 **Published:** `true`
 
+**Canonical Name:** `@noodlestan/conventions-knowledge`
+
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-conventions` — package ownership, composition, authoring, and validation meta-conventions.
 
 **Files:**
 

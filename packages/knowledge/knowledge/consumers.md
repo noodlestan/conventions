@@ -1,4 +1,4 @@
-# Knowledge Examples
+# Consumers: Knowledge Conventions
 
 - `checkouts/art-md/knowledge/index.md` — full documents/design/ADR/package-reference index.
 - `checkouts/registry/knowledge/index.md` — component and design index with external policy references.

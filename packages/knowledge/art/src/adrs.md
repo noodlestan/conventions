@@ -1,56 +1,89 @@
 # Conventions: Knowledge / Architectural Decisions
 
-**Purpose:** Preserve the rationale and effects of adopted architectural choices.
+**Purpose:** Preserve load-bearing decisions with their rationale so future readers can find them and understand what they commit to.
 
-**Description:** Architectural decision records capture the problem context, decision lifecycle, selected choice, and consequences rather than acting as general design documents.
+**Description:** Guidance for ADR shape, wording, topic grouping, and scope.
 
-## Convention: Decision Record Context
+## Convention: ADR Shape
 
-**Summary:** Record the context that makes an adopted architectural decision necessary.
+**Summary:** Make status and decision mandatory in an ADR; context and consequences are optional.
+
+**Required:**
+
+```text
+# ADR: {Choice}
+
+**Status:** Accepted
+
+## Decision
+
+{Chosen approach}
+```
+
+**Note:** Context explains why the choice was needed; consequences record what follows from it.
+
+## Convention: ADR Wording
+
+**Summary:** State the decision in prose with minimal usage of symbols, rather than symbol-only fragments or symbol-heavy prose.
+
+**Avoid:**
+
+```text
+A -> B; C => D; E / F
+```
 
 **Avoid:**
 
 ```md
-# ADR: Storage
-
-**Decision:** Use the selected store.
+The `parser` hands its `AST` to `serializer()` which generates `output` via `Codec.output()`.
 ```
 
 **Prefer:**
 
 ```md
-# ADR: Storage
-
-**Status:** Accepted
-
-## Context
-
-The system needs durable, queryable state.
+The parser hands its AST to `serializer()`; the serializer owns output formatting.
 ```
 
-## Convention: Decision Record Consequences
+## Convention: ADRs Grouped by Topic
 
-**Summary:** Record the status, decision, and consequences of an adopted choice.
+**Summary:** Group ADRs under a topic file so related decisions stay together.
 
 **Avoid:**
 
-```md
-## Decision
-
-Use the selected approach.
+```text
+knowledge/adr/
+  storage-framework.md
+  storage-format.md
+  auth-strategy.md
+  auth-dependencies.md
 ```
 
 **Prefer:**
 
-```md
-**Status:** Accepted
-
-## Decision
-
-Use the selected approach.
-
-## Consequences
-
-- The chosen boundary becomes the integration contract.
-- The rejected alternative is no longer the default.
+```text
+knowledge/adr/
+  storage.md
+    ## Store
+    ## Format
+  auth.md
+    ## Strategy
+    ## Dependencies
 ```
+
+## Convention: ADR Scope
+
+**Summary:** Reserve ADRs for architectural decisions; put design decisions in a design document.
+
+**Avoid:**
+
+```text
+knowledge/adr/api-methods.md
+```
+
+**Prefer:**
+
+```text
+knowledge/design/api.md  ## Methods
+```
+
+**Note:** An ADR records a durable choice that constrains the system's shape; a design document explains how part of that shape is realised.
