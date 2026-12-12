@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/conventions-jsx",
-  "version": "0.0.1",
-  "description": "Reference conventions for JSX, extending TypeScript conventions.",
+  "version": "0.2.0",
+  "description": "Conventions for JSX syntax and authoring, extending TypeScript conventions.",
   "keywords": [
     "jsx",
     "typescript",
@@ -34,6 +34,6 @@
     "ci": "npm run lint"
   },
   "dependencies": {
-    "@noodlestan/conventions-typescript": "*"
+    "@noodlestan/conventions-typescript": "0.2.0"
   }
 }

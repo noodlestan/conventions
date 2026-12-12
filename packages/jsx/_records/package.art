@@ -4,13 +4,11 @@
 
 **Purpose:** JSX syntax and authoring conventions.
 
-**Description:** Reference conventions for JSX, extending TypeScript conventions.
+**Description:** Conventions for JSX syntax and authoring, extending TypeScript conventions.
 
 **Path:** `packages/jsx/`
 
-**Canonical Name:** `@noodlestan/conventions-jsx`
-
-**Version:** `0.0.1`
+**Version:** `0.0.2`
 
 **Private:** `false`
 
@@ -22,6 +20,8 @@
 - style-guide
 
 **Published:** `true`
+
+**Canonical Name:** `@noodlestan/conventions-jsx`
 
 **Language:** Markdown
 

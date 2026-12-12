@@ -1,5 +1,9 @@
 # Conventions: JSX / Icons
 
+**Purpose:** Keep icon usage consistent and tree-shakeable.
+
+**Description:** Guidance for importing and naming icons from the icon library.
+
 ## Convention: Import Icons by Path
 
 **Summary:** Icons MUST be imported by path from `lucide-solid`, never from the barrel.

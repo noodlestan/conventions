@@ -1,8 +1,12 @@
 # Conventions: JSX / Events
 
+**Purpose:** Make event handling in components predictable and easy to follow.
+
+**Description:** Guidance for the placement, naming, and suppression of event handlers in JSX.
+
 ## Convention: Extract Multi-Line Event Handlers
 
-**Summary:** Event handlers with more than 1 line MUST be extracted to named const functions inside the component body.
+**Summary:** Use inline arrow handlers only for single-expression delegates; extract every longer handler to a named const function inside the component body.
 
 **Avoid:**
 
@@ -26,34 +30,12 @@ const handleButtonClick = () => {
 };
 
 <button onClick={handleButtonClick}>Click</button>;
-```
-
-## Convention: Inline Handlers for Single Expressions Only
-
-**Summary:** Inline arrow handlers are allowed only for single-expression delegates.
-
-**Avoid:**
-
-```tsx
-<button
-  onClick={() => {
-    doSomething();
-    doMore();
-  }}
->
-  Click
-</button>
-```
-
-**Prefer:**
-
-```tsx
-<button onClick={() => doSomething()}>Click</button>
+<button onClick={() => doSomething()}>Reset</button>;
 ```
 
 ## Convention: Named Event Handler Pattern
 
-**Summary:** Local event handlers must be named `handleThingEvent` after the event `onEvent` and the `Thing` the event qualifier.
+**Summary:** Local event handlers must be named `handleThingEvent`, combining the target control and the qualifier of `onEvent`.
 
 **Avoid:**
 
