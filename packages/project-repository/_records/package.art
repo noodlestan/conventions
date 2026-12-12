@@ -1,0 +1,37 @@
+# Module
+
+## Package: Project Repository Conventions
+
+**Purpose:** Define NPM-managed project-repository conventions for a repository that serves as a project's implementation or planning home.
+
+**Description:** NPM-specific conventions for a project repository's identity, root scaffold and resources, project/repository relationships, and project-level lifecycle and planning boundaries.
+
+**Path:** `packages/project-repository/`
+
+**Version:** `0.1.0`
+
+**Private:** `false`
+
+**Keywords:**
+
+- tooling
+- scaffold
+- conventions
+
+**Published:** `true`
+
+**Canonical Name:** `@noodlestan/conventions-project-repository`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+- `templates`
+
+**License:** License: Noodlestan 2026 MIT

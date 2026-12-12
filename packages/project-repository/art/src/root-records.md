@@ -1,18 +1,14 @@
-# Conventions: Project Repository / Project Record
+# Conventions: Project Repository / Root Records
+
+> Extends and overrides `@noodlestan/conventions-repository`.
 
 **Purpose:** Make the project record and its identity discoverable in the project's home repository.
 
-**Description:** These rules own the project record. The repository record, root scaffold, and guide content remain owned by repository and guide conventions; license resource format remains owned by license conventions.
+**Description:** Guidance for the project record's location and identity fields.
 
 ## Convention: Project Record Location
 
 **Summary:** Place the project record at `_records/project.art` in the repository that hosts the project.
-
-**Avoid:**
-
-```text
-docs/project.art
-```
 
 **Prefer:**
 
@@ -46,6 +42,4 @@ _records/project.art
 - markdown
 
 **Private:** `false`
-
-**License:** License: Noodlestan 2026 MIT
 ```

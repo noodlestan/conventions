@@ -1,4 +1,4 @@
-# Project Repository Examples
+# Consumers: Project Repository Conventions
 
 - `checkouts/art-md/_guide.md` — project monorepo with one roadmap and backlog.
 - `checkouts/stickfoo-project/_guide.md` — project planning repository coordinating implementation repositories.

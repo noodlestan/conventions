@@ -1,0 +1,42 @@
+{
+  "name": "@noodlestan/conventions-project-repository",
+  "version": "0.2.0",
+  "description": "NPM-specific conventions for a project repository's identity, root scaffold and resources, project/repository relationships, and project-level lifecycle and planning boundaries.",
+  "keywords": [
+    "tooling",
+    "scaffold",
+    "conventions"
+  ],
+  "author": "Noodlestan Collective",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/noodlestan/conventions.git",
+    "directory": "packages/project-repository"
+  },
+  "private": false,
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "art",
+    "README.md",
+    "LICENSE-MIT",
+    "CHANGELOG.md",
+    "templates"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@noodlestan/conventions-knowledge": "0.2.0",
+    "@noodlestan/conventions-npm-manifest": "0.2.0",
+    "@noodlestan/conventions-package": "0.2.0",
+    "@noodlestan/conventions-repository": "0.2.0"
+  },
+  "scripts": {
+    "lint": "prettier . -c",
+    "lint:fix": "prettier . -c --write",
+    "ci": "npm run lint"
+  }
+}
