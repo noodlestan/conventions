@@ -39,9 +39,9 @@ These conventions exist so scaffolding and planning agents can rely on reusable 
 ## Definitions
 
 - **Convention package** — one npm package per coherent concern, living at `packages/{name}/`. Example: `@noodlestan/conventions-typescript`.
-- **Index document** — `art/index.md`: the terse, scannable entry point of a package. Purpose, principles, group headings, and one-line rule summaries.
+- **Index document** — `art/index.md`: the scannable entry point of a package, with one entry per convention pointing to its expanded source document.
 - **Source document** — `art/src/{group}.md`: the expanded rules and examples for one group of the index, reached through a `:READ` directive.
-- **Package dependency** — a relationship between two convention packages, declared in `package.json` and named in the package record. Example: `conventions-jsx` depends on `conventions-typescript`.
+- **Convention dependency** — an `Extends` or `Requires` relationship between convention packages, declared in `package.json` and classified in `knowledge/overview.md`. Example: `conventions-jsx` extends `conventions-typescript`.
 - **Record** — the `_records/` metadata co-located with what it describes: project, repository, package, and npm deployment.
 - **ADR** — an adopted architecture decision recorded under `knowledge/records/adr/`.
 - **Parking lot** — `_backlog/_parking-lot.md`: short-term actionables, open questions, and blockers.
@@ -52,7 +52,7 @@ These conventions exist so scaffolding and planning agents can rely on reusable 
 
 **Author or edit a convention:** add a group or a rule following [authoring.md](authoring.md), index it, and bump the package version and changelog.
 
-**Add a package:** create `packages/{name}/` with its record, package metadata, index document, and source documents; declare any base package as a dependency. The principles in [principles.md](principles.md) and the ADRs decide whether the concern warrants a package.
+**Add a package:** create `packages/{name}/` with its record, package metadata, knowledge core, index document, and source documents; declare convention dependencies in `package.json` and classify them in `knowledge/overview.md`. The principles in [principles.md](principles.md) and the ADRs decide whether the concern warrants a package.
 
 **Plan the next change:** open the question in [the parking lot](../_backlog/_parking-lot.md), raise an ADR proposal when the change is architectural, then write the plan.
 
@@ -64,7 +64,7 @@ Each package keeps `_guide.md`, `_records/`, `art/index.md`, and `art/src/*.md`,
 
 ### Dependencies between packages
 
-A package that builds on another declares that dependency in `package.json` and in its package record. npm resolves the relationship when a consumer installs both, so base conventions arrive transitively and are never duplicated. See the [Packaging ADR](records/adr/packaging.art).
+A convention package declares each direct convention dependency in `package.json` and classifies it as `Extends` or `Requires` in `knowledge/overview.md`. NPM resolves these runtime dependencies transitively. Repository authoring conventions belong in the repository's `devDependencies`. See the [Packaging ADR](records/adr/packaging.art).
 
 ### Publishing
 

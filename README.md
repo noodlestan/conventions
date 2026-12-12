@@ -6,6 +6,10 @@ Conventions packages for Noodlestan stack, including Typescript, JSX, Solid JS, 
 
 **Keywords:** conventions, style-guide.
 
+**Quick Links:**
+
+- [Docs](https://conventions.noodlestan.org)
+
 ## Convention Packages
 
 The convention documents live under their approved package boundaries. See the [inventory](packages/index.md) for package ownership and extension relationships.

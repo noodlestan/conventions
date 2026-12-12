@@ -1,22 +1,22 @@
 # Design: Convention Dependencies
 
-**Purpose:** Define how convention packages compose without repeating ownership or stack-specific policy.
+**Purpose:** Define how one convention package extends or requires another.
 
-## Dependency Kinds
+## Relationship Types
 
-- **Extension** — a package specialises a broader package and inherits its rules transitively.
-- **Reference** — a package requires another convention to describe a resource it includes; it links to that owner instead of restating its contents.
-- **Policy input** — a package uses an external policy as an authoring or validation source; the policy remains owned by its source repository.
+- **Extends** — a specialized convention package inherits a broader package's rules and may add or constrain them.
+- **Requires** — a convention package needs another package for its own rules to be applied, without specializing that package.
 
 ## Rules
 
-- Declare every package dependency in the manifest and package record.
-- Use the nearest common package as the owner of shared rules.
-- Never copy a base convention into an extending package.
-- Keep generic resource structure independent from stack-specific policies.
-- A scaffold or plan must identify unresolved policy inputs and request an authoritative example when the required policy is absent.
-- Validation checks ownership, dependency direction, references, required files, and policy applicability together.
+- Declare every direct convention dependency as a runtime dependency in `package.json`.
+- List the same direct dependencies in `knowledge/overview.md`, classifying each as `Extends` or `Requires`.
+- Explain the inherited scope for each extension and why each required package is needed; state `None` when there are no direct dependencies.
+- Use `Extends` only when the package inherits and specializes a broader package's rules.
+- Use `Requires` when the dependency is necessary to apply the package's own rules, but those rules do not extend it.
+- Point each relationship from the dependent convention package to its base or required package; avoid cycles.
+- Keep repository authoring/tooling conventions in the repository's `devDependencies`, not in published convention-package dependencies.
 
-## Dependency Direction
+## Validation
 
-Dependencies flow from specific concerns to broader reusable concerns. Extension and reference dependencies may be transitive, but a package must not introduce a cycle or depend on a narrower concern merely to reuse one rule.
+Check that manifest and overview dependency names agree, relationship types are accurate, and all dependencies resolve.

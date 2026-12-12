@@ -16,9 +16,9 @@ These rules apply to every package under `packages/`. They describe how document
 ```text
 packages/{name}/
   _guide.md                 — package overview, layout, agent interactions
-  _records/package.art      — the package's identity and its dependencies
+  _records/package.art      — the package's identity and purpose
   _records/npm-deployment.art — publication record
-  art/index.md              — the index: purpose, principles, groups, terse rules
+  art/index.md              — the index: group headings, source links, and terse rules
   art/src/{group}.md        — expanded rules and examples for one group
   README.md                 — install and usage for consumers
   CHANGELOG.md              — released versions
@@ -29,32 +29,27 @@ Every document in `art/` belongs to this package. A document needed by two packa
 
 ## Index Document
 
-`art/index.md` is the entry point. It must be scannable end to end.
+`art/index.md` is the entry point. It must be scannable end to end, and sufficient on its own for most agents to learn and apply a rule without opening its source document.
 
 ```md
 # Conventions: {Package}
-
-**Purpose:** {one line: the outcome this package delivers}
-
-**Description:** {one paragraph: what kind of rules it contains}
-
-## Principles
-
-- {principle that justifies the rules below}
 
 ## Conventions: {Package} / {Group}
 
 :READ `./src/{group}.md` for expanded rules and examples.
 
-- **{Terse Name}** – {summary of the rule, ~200 characters}
+- **{Terse Name}** – {the source `**Summary:**` verbatim, up to 200 characters}
 ```
 
 Rules for the index:
 
 - The H1 is always `# Conventions: {Package}`.
+- Keep package Purpose and Description in the README; keep principles in `knowledge/overview.md`, not in the index.
 - One `## Conventions: {Package} / {Group}` section per group, in a deliberate reading order.
 - Every group section opens with its `:READ` directive to the group's source document.
 - An index entry is a name and a summary, not a discussion. Include a code snippet only when the snippet _is_ the rule.
+- Copy the source convention's `**Summary:**` verbatim into the index entry. One authoritative statement of each rule prevents the index from drifting into a weaker paraphrase.
+- When a summary exceeds 200 characters, condense it only enough to fit. Preserve the condition, the required or forbidden outcome, and any exception or scope the rule states; losing these turns the index into a hint rather than a usable rule.
 - Every index entry must have a matching source document entry, and every source entry must be listed in the index.
 
 ## Source Document
@@ -89,7 +84,9 @@ Rules for a source document:
 
 - The H1 is `# Conventions: {Package} / {Group}`; `Purpose` and `Description` come before any rule.
 - Each convention is a `## Convention: {Name}` section with exactly one `**Summary:**`.
-- A convention ends with one or more `**Avoid:**` / `**Prefer:**` pairs. Use `**Forbidden:**` for an absolute ban that has no acceptable in-place variant.
+- A convention ends with at least one example: `**Avoid:**` or `**Prefer:**` (one or both), `**Forbidden:**` for an absolute ban with no acceptable in-place variant, or `**Required:**` for an absolute positive requirement. Both Avoid and Prefer are recommended for rules that have acceptable in-place variants.
+- `Avoid` and `Forbidden` examples may be repeated when a rule has more than one distinct counterexample or ban.
+- Exceptionally, when the rationale for a rule is obscure and requires clarification, a `**Note:**` may be added — for example, when a framework fails quietly in the absence of a particular pattern.
 - Examples are minimal: only the lines needed to show the rule, in the language of the package.
 - A group file may open with a group-level `Purpose` when the whole group shares one outcome; individual conventions still keep their own `Summary`.
 
@@ -112,8 +109,8 @@ Rules for a source document:
 
 1. Confirm the concern does not already belong to an existing package: a concern is split out by responsibility, not by technology accident. See the [Taxonomy ADR](records/adr/taxonomy.art).
 2. Scaffold `packages/{name}/` with `_guide.md`, `_records/`, `art/index.md`, and the package metadata (`package.json`, `README.md`, `CHANGELOG.md`, `LICENSE-MIT`).
-3. Write `_records/package.art` with the canonical name (`@noodlestan/conventions-{concern}`) and its dependencies.
-4. Declare any base package as a dependency in `package.json`, matching the package record. See the [Packaging ADR](records/adr/packaging.art).
+3. Write `_records/package.art` with the canonical name (`@noodlestan/conventions-{concern}`), purpose, and description.
+4. Declare direct convention dependencies in `package.json` and classify them as `Extends` or `Requires` in `knowledge/overview.md`. See the [Packaging ADR](records/adr/packaging.art).
 5. Add the package to the project record's resources and to the repository [inventory](../packages/index.md).
 
 ## Depending on a Base Package

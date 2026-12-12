@@ -21,9 +21,9 @@
 
 **Context:** Some conventions specialise broader ones. Copying base documents into a specialised package creates drift; treating every package as unrelated loses the relationship consumers need.
 
-**Decision:** A package that builds on another declares that package as an npm dependency, and names it in its package record. The depending package's documents add to or constrain the base; they never copy the base's content. Consumers resolve the relationship transitively, through npm.
+**Decision:** A convention package that extends or requires another declares it as an NPM runtime dependency in `package.json` and classifies it as `Extends` or `Requires` in `knowledge/overview.md`. An extending package adds to or constrains its base; it does not copy the base's content. Consumers resolve both relationships transitively through NPM.
 
 **Consequences:**
 
-- Inheritance is explicit, versioned, and visible in `package.json`.
+- Extension and requirement relationships are explicit, versioned, and visible in `package.json` and `knowledge/overview.md`.
 - Adding, changing, or removing a dependency between packages is an ordinary dependency change rather than a content migration.

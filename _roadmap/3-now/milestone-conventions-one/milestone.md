@@ -42,20 +42,20 @@ Adoption is tracked by `$MANAGEMENT/_ops/conventions/adoption.md`.
 
 The following conventions packages are in progress or planned.
 
-| Package           | Path                                       | Status    |
-| ----------------- | ------------------------------------------ | --------- |
-| TypeScript        | `$CONVENTIONS/packages/typescript/`        | `ALPHA`   |
-| JSX               | `$CONVENTIONS/packages/jsx/`               | `ALPHA`   |
-| SCSS              | `$CONVENTIONS/packages/scss/`              | `ALPHA`   |
-| SolidJS           | `$CONVENTIONS/packages/solidjs/`           | `DRAFT`   |
-| Commits           | `$CONVENTIONS/packages/commits/`           | `DRAFT`   |
-| Tests             | `$CONVENTIONS/packages/tests/`             | `PLANNED` |
-| Unit Tests        | `$CONVENTIONS/packages/unit-tests/`        | `PLANNED` |
-| Integration Tests | `$CONVENTIONS/packages/integration-tests/` | `PLANNED` |
-| HTML              | `$CONVENTIONS/packages/html/`              | `PLANNED` |
-| Configuration     | `$CONVENTIONS/packages/configuration/`     | `PLANNED` |
-| Markdown          | `$CONVENTIONS/packages/markdown/`          | `PLANNED` |
-| Art               | `$CONVENTIONS/packages/art/`               | `PLANNED` |
+| Package            | Path                                        | Status    |
+| ------------------ | ------------------------------------------- | --------- |
+| TypeScript         | `$CONVENTIONS/packages/typescript/`         | `ALPHA`   |
+| JSX                | `$CONVENTIONS/packages/jsx/`                | `ALPHA`   |
+| SCSS               | `$CONVENTIONS/packages/scss/`               | `ALPHA`   |
+| SolidJS            | `$CONVENTIONS/packages/solidjs/`            | `DRAFT`   |
+| Commits            | `$CONVENTIONS/packages/commits/`            | `DRAFT`   |
+| Tests              | `$CONVENTIONS/packages/tests/`              | `PLANNED` |
+| TypeScript Testing | `$CONVENTIONS/packages/typescript-testing/` | `PLANNED` |
+| Integration Tests  | `$CONVENTIONS/packages/integration-tests/`  | `PLANNED` |
+| HTML               | `$CONVENTIONS/packages/html/`               | `PLANNED` |
+| Configuration      | `$CONVENTIONS/packages/configuration/`      | `PLANNED` |
+| Markdown           | `$CONVENTIONS/packages/markdown/`           | `PLANNED` |
+| Art                | `$CONVENTIONS/packages/art/`                | `PLANNED` |
 
 ---
 

@@ -8,7 +8,7 @@ WIP tracker, structured like the session parking lot: **ACTIONABLE** (in progres
 
 ## ACTIONABLE
 
-- **Fix Conventions Unit Tests** — Cleanup project specific pollution in `packages/unit-tests/art/src/structure.md`: "Port shared utilities from `$ART_WORKs` instead of re-inventing them.".
+- **Fix Conventions TypeScript Testing** — Cleanup project specific pollution in `packages/typescript-testing/art/src/structure.md`: "Port shared utilities from `$ART_WORKs` instead of re-inventing them.".
 
 ## PENDING
 
