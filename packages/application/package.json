@@ -1,10 +1,8 @@
 {
   "name": "@noodlestan/conventions-application",
-  "version": "0.1.0",
-  "description": "Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, and separating application dependencies from workspace tooling.",
+  "version": "0.2.0",
+  "description": "Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, separating application dependencies from workspace tooling, and installing conventions for the chosen package manager.",
   "keywords": [
-    "application",
-    "runtime",
     "tooling",
     "conventions"
   ],
@@ -29,12 +27,7 @@
     "node": ">=22"
   },
   "dependencies": {
-    "@noodlestan/conventions-knowledge": "0.1.0",
-    "@noodlestan/conventions-license": "0.1.0",
-    "@noodlestan/conventions-npm-manifest": "0.1.0",
-    "@noodlestan/conventions-package": "0.1.0",
-    "@noodlestan/conventions-guide": "0.1.0",
-    "@noodlestan/conventions-readme": "0.1.0"
+    "@noodlestan/conventions-package": "0.2.0"
   },
   "scripts": {
     "lint": "prettier . -c",

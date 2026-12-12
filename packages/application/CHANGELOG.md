@@ -1,7 +1,14 @@
 # CHANGELOG
 
-## 0.1.0
+## 0.2.0
 
 ### Added
 
-- **Application:** Added application identity, private manifest, runtime, tooling, and dependency-boundary conventions.
+- **Package Records** – Deployment, environment, and infrastructure records with their guide listings.
+- **Scaffold** – Package-manager conventions and private manifest posture.
+
+### Documented
+
+- **Overview:** Principles re-derived from the group purposes.
+- **Consumers:** Annotated application examples.
+- **Guide:** Recommended Reading, Package Layout, Records Management, and Operating Instructions.

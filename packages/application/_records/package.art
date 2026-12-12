@@ -2,15 +2,11 @@
 
 ## Package: Application Conventions
 
-**Name:** `application`
-
 **Purpose:** Define application-specific identity, private manifest posture, runtime fields, and dependency boundaries.
 
-**Description:** Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, and separating application dependencies from workspace tooling.
+**Description:** Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, separating application dependencies from workspace tooling, and installing conventions for the chosen package manager.
 
 **Path:** `packages/application/`
-
-**Canonical Name:** `@noodlestan/conventions-application`
 
 **Version:** `0.1.0`
 
@@ -18,25 +14,16 @@
 
 **Keywords:**
 
-- application
-- runtime
 - tooling
 - conventions
 
 **Published:** `true`
 
+**Canonical Name:** `@noodlestan/conventions-application`
+
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose.
-- **Reference:** `@noodlestan/conventions-guide` — guide layout and operating instructions.
-- **Reference:** `@noodlestan/conventions-readme` — README identity and adoption content.
-- **Reference:** `@noodlestan/conventions-license` — license-file format.
-- **Reference:** `@noodlestan/conventions-knowledge` — knowledge ownership and reachability.
-- **Reference:** `@noodlestan/conventions-npm-manifest` — generic manifest fields and dependency pinning.
 
 **Files:**
 

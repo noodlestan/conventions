@@ -1,46 +1,50 @@
-# Conventions: Application
+# Application Conventions
 
-Application-specific conventions for identifying private executable packages,
-their runtime entry points, tooling, and application boundaries.
+Conventions for identifying executable applications, keeping them private and unpublished, declaring their entry and runtime tooling, separating application dependencies from workspace tooling, and installing conventions for the chosen package manager.
 
 ## Recommended Reading
 
-Agents SHOULD scan these files when creating or maintaining an application:
+Agents SHOULD scan these files for relevant clarifications when faced with ambiguity or omissions that may result from missing definitions.
 
-- `art/index.md` — the package entry point and application rule index.
-- `art/src/identity.md` — application identity and purpose.
-- `art/src/runtime.md` — entry, runtime, tooling, and command fields.
-- `art/src/boundaries.md` — private posture and application dependency boundaries.
-- `_records/package.art` — the application package record and dependency semantics.
+- `_guide.md` — this file: package overview, layout, and operating instructions.
+- `art/index.md` — conventions index.
 
 ## Package Layout
 
 ```
-_guide.md                    — package overview and layout
-_records/                    — package and deployment records
-art/index.md                 — terse convention index
-art/src/{group}.md           — expanded convention groups
-README.md                    — consumer installation and usage
-CHANGELOG.md                — released versions
-LICENSE-MIT                 — package license
-package.json                — package metadata
+_records/  — package records
+art/       — conventions
+art/src/   — conventions modules
 ```
-
-## Dependencies
-
-This package extends concrete package conventions and references guide, README,
-license, knowledge, and NPM manifest conventions. Those packages retain
-ownership of their generic resources; this package adds application policy only.
 
 ## Records Management
 
+Records are co-located with the resources they describe in `_records/` directories:
+
 - **Package:** `_records/package.art`
 - **Deployment:** `_records/npm-deployment.art`
-- **Application Deployment:** `{application}/_records/*-deployment.art`
 
-## Operating Instructions: Verification
+## Operating Instructions
+
+### Operating Instructions: Setting Up
+
+Run from the repository root:
+
+```bash
+npm ci
+```
+
+### Operating Instructions: Verifying Step
 
 Run from this package directory:
+
+```bash
+npm run lint
+```
+
+### Operating Instructions: Verifying Completion
+
+Run from the repository root:
 
 ```bash
 npm run ci
