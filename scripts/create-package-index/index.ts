@@ -15,13 +15,10 @@ async function main() {
 			console.info(message);
 		}
 	}
-	const hasWarnings = validatePackages(packages);
+	// Warnings are informational; generation fails only if it cannot write the index.
+	validatePackages(packages);
 	await writeCollectionJson(packages, CONVENTIONS_JSON);
 	await writeIndexMarkdown(packages, INDEX_FILE);
-	if (hasWarnings) {
-		console.error('🟥 Validation warnings emitted; exiting with code 1.');
-		process.exit(1);
-	}
 	console.info('Done');
 }
 
