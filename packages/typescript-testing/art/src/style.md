@@ -1,8 +1,8 @@
-# Conventions: Unit Tests / Style
+# Conventions: TypeScript Testing / Style
 
-**Purpose:** Uniform test prose and layout.
+**Purpose:** Make test cases easy to scan and compare.
 
-**Description:** Test description prefixes and blank-line block structure.
+**Description:** Guidance for test descriptions and in-test layout.
 
 ## Convention: Test Description Prefixes
 

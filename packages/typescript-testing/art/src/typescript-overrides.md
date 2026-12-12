@@ -1,8 +1,8 @@
-# Conventions: Unit Tests / TypeScript Overrides
+# Conventions: TypeScript Testing / TypeScript Overrides
 
 **Purpose:** Relax TypeScript conventions where test code would otherwise fight its own idioms.
 
-**Description:** Test-code exemptions from the TypeScript conventions. Each rule names the TypeScript convention it overrides and the nature of the override.
+**Description:** Guidance for scoping exceptions to inherited TypeScript rules.
 
 ## Convention: No Multi-Line Nested Declarations (Relaxed)
 

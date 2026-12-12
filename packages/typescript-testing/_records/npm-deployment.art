@@ -1,8 +1,8 @@
 # Module
 
-## NPM Package Deployment: Unit Tests Conventions
+## NPM Package Deployment: TypeScript Testing Conventions
 
-**Owner:** Package: Unit Tests Conventions
+**Owner:** Package: TypeScript Testing Conventions
 
 **Status:** `PENDING`
 
@@ -10,7 +10,7 @@
 
 **Deploy:** Deployment Command: NPM Package CLI
 
-**Canonical Name:** `@noodlestan/conventions-unit-tests`
+**Canonical Name:** `@noodlestan/conventions-typescript-testing`
 
 **Registry:** `https://registry.npmjs.org`
 

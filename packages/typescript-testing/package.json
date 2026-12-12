@@ -1,9 +1,9 @@
 {
-  "name": "@noodlestan/conventions-unit-tests",
-  "version": "0.1.0",
-  "description": "Reference conventions for unit tests, extending TypeScript conventions.",
+  "name": "@noodlestan/conventions-typescript-testing",
+  "version": "0.2.0",
+  "description": "Conventions for TypeScript testing, extending TypeScript conventions.",
   "keywords": [
-    "unit-tests",
+    "typescript-testing",
     "conventions",
     "style-guide"
   ],
@@ -12,7 +12,7 @@
   "repository": {
     "type": "git",
     "url": "https://github.com/noodlestan/conventions.git",
-    "directory": "packages/unit-tests"
+    "directory": "packages/typescript-testing"
   },
   "private": false,
   "publishConfig": {
@@ -33,6 +33,6 @@
     "ci": "npm run lint"
   },
   "dependencies": {
-    "@noodlestan/conventions-typescript": "*"
+    "@noodlestan/conventions-typescript": "0.2.0"
   }
 }

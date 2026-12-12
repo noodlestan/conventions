@@ -1,0 +1,36 @@
+# Module
+
+## Package: TypeScript Testing Conventions
+
+**Purpose:** TypeScript testing conventions for Noodlestan.
+
+**Description:** Conventions for TypeScript testing, extending TypeScript conventions.
+
+**Path:** `packages/typescript-testing/`
+
+**Version:** `0.1.1`
+
+**Private:** `false`
+
+**Keywords:**
+
+- typescript-testing
+- conventions
+- style-guide
+
+**Published:** `true`
+
+**Canonical Name:** `@noodlestan/conventions-typescript-testing`
+
+**Language:** Markdown
+
+**PackageFile:** package.json
+
+**Files:**
+
+- `art`
+- `README.md`
+- `LICENSE-MIT`
+- `CHANGELOG.md`
+
+**License:** License: Noodlestan 2026 MIT

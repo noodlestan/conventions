@@ -1,8 +1,8 @@
-# Conventions: Unit Tests / Naming
+# Conventions: TypeScript Testing / Naming
 
 **Purpose:** Identify fixtures, mocks, and spies at a glance so readers know whether data is real or faked.
 
-**Description:** Naming rules for fixture factories, mock factories, function mocks, and spies.
+**Description:** Guidance for naming test data and doubles at their declaration sites.
 
 ## Convention: Fixture Factory Naming
 
