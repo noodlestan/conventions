@@ -1,5 +1,9 @@
 # Conventions: SCSS / Naming
 
+**Purpose:** Make component styles and their states identifiable from their selectors.
+
+**Description:** Guidance for the selector vocabulary used by component styles.
+
 ## Convention: Root Class Naming
 
 **Summary:** The root class MUST match the component PascalCase name.

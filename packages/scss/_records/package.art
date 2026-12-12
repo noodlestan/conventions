@@ -4,11 +4,11 @@
 
 **Purpose:** SCSS and styling conventions.
 
-**Description:** Reference conventions for SCSS.
+**Description:** Conventions for SCSS structure, naming, layers, and design tokens.
 
 **Path:** `packages/scss/`
 
-**Version:** `0.0.1`
+**Version:** `0.0.2`
 
 **Private:** `false`
 

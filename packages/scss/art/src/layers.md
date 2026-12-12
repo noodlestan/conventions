@@ -1,5 +1,9 @@
 # Conventions: SCSS / Layers
 
+**Purpose:** Make stylesheet order and cascade dependencies explicit.
+
+**Description:** Guidance for layer wrapping and declared cascade order.
+
 ## Convention: Layer Wrapping
 
 **Summary:** Every SCSS module MUST wrap all of its rules in `@layer <layer>.<nested>.<path>`.

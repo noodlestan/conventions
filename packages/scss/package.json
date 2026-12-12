@@ -1,7 +1,7 @@
 {
   "name": "@noodlestan/conventions-scss",
-  "version": "0.0.1",
-  "description": "Reference conventions for SCSS.",
+  "version": "0.2.0",
+  "description": "Conventions for SCSS structure, naming, layers, and design tokens.",
   "keywords": [
     "scss",
     "conventions",
@@ -31,5 +31,6 @@
     "lint": "prettier . -c",
     "lint:fix": "prettier . -c --write",
     "ci": "npm run lint"
-  }
+  },
+  "dependencies": {}
 }

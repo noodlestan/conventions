@@ -1,6 +1,10 @@
 # @noodlestan/conventions-scss
 
-SCSS conventions part of the Noodlestan conventions package.
+> SCSS and styling conventions.
+
+Conventions for SCSS structure, naming, layers, and design tokens.
+
+This package is part of the [Noodlestan Conventions](https://conventions.noodlestan.org) project.
 
 ## Installation
 
@@ -10,7 +14,31 @@ npm install @noodlestan/conventions-scss
 
 ## Usage
 
-This package provides convention references for SCSS.
+Add the following to your project's agent instructions entry point, typically `AGENTS.md` or `_guide.md` when using [Art Domains](https://art-domains.noodlestan.org) agent harness.
+
+```md
+## Conventions
+
+This repository follows strict conventions.
+
+Read the convention entry points listed below and follow them when planning and executing work.
+
+The following conventions apply to this package:
+
+- `./node_modules/@noodlestan/conventions-scss/art/index.md` — SCSS conventions.
+
+In case of ambiguity or conflict applying conventions, follow links from the convention indexes to extended convention files and read the examples there for what to follow and what to avoid.
+```
+
+## Development
+
+Make sure you read the [Noodlestan Conventions README](../../README.md) first.
+
+### Scripts
+
+- **$** `npm run lint` — Check package formatting and conventions
+- **$** `npm run lint:fix` — Fix package formatting issues
+- **$** `npm run ci` — Run package CI checks
 
 ## License
 

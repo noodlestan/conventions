@@ -1,5 +1,9 @@
 # Conventions: SCSS / Tokens
 
+**Purpose:** Make a custom property's ownership and intended reach clear.
+
+**Description:** Guidance for naming component properties and limiting where they are read.
+
 ## Convention: Internal Property Prefix
 
 **Summary:** Internal component CSS custom properties MUST use `--__` prefix (double underscore) to distinguish from public design tokens.
