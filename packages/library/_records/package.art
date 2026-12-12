@@ -2,15 +2,11 @@
 
 ## Package: Library Conventions
 
-**Name:** `library`
-
 **Purpose:** Define library-specific identity, public boundaries, delivery outputs, and compatibility constraints.
 
-**Description:** Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, and recording the runtime constraints consumers can rely on.
+**Description:** Conventions for identifying reusable libraries, aligning their source, build, export, manifest, README, and published-file boundaries, recording runtime constraints, and installing conventions for the chosen package manager.
 
 **Path:** `packages/library/`
-
-**Canonical Name:** `@noodlestan/conventions-library`
 
 **Version:** `0.1.0`
 
@@ -18,25 +14,17 @@
 
 **Keywords:**
 
-- library
-- public-api
-- exports
+- tooling
+- scaffold
 - conventions
 
 **Published:** `true`
 
+**Canonical Name:** `@noodlestan/conventions-library`
+
 **Language:** Markdown
 
 **PackageFile:** package.json
-
-**Dependencies:**
-
-- **Extension:** `@noodlestan/conventions-package` — concrete package identity and purpose.
-- **Reference:** `@noodlestan/conventions-guide` — guide layout and operating instructions.
-- **Reference:** `@noodlestan/conventions-readme` — README identity and adoption content.
-- **Reference:** `@noodlestan/conventions-license` — license-file format.
-- **Reference:** `@noodlestan/conventions-knowledge` — knowledge ownership and reachability.
-- **Reference:** `@noodlestan/conventions-npm-manifest` — generic manifest fields and dependency pinning.
 
 **Files:**
 

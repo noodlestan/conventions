@@ -2,7 +2,7 @@
 
 **Purpose:** Make the supported library API reproducible from source through publication and usage.
 
-**Description:** These rules cover library entry points, build output, manifest exports, and private implementation boundaries. Generic manifest field order and dependency pinning remain owned by the NPM manifest convention.
+**Description:** Guidance for the boundary between a library's public API and its implementation.
 
 ## Convention: Public Entry Alignment
 
@@ -27,7 +27,7 @@ build:   dist/index.js
 
 ## Convention: Private Implementation Boundary
 
-**Summary:** Keep implementation modules outside the supported public API unless the library explicitly exports them.
+**Summary:** Export only supported public modules from the manifest; keep implementation modules out of `exports`.
 
 **Avoid:**
 
