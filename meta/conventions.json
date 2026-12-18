@@ -19,7 +19,7 @@
   },
   {
     "name": "@noodlestan/conventions-jsx",
-    "version": "0.0.1",
+    "version": "0.2.0",
     "description": "Conventions for JSX syntax and authoring, extending TypeScript conventions.",
     "dependencies": { "@noodlestan/conventions-typescript": "0.2.0" }
   },
@@ -75,19 +75,19 @@
   },
   {
     "name": "@noodlestan/conventions-scss",
-    "version": "0.0.1",
+    "version": "0.2.0",
     "description": "Conventions for SCSS structure, naming, layers, and design tokens.",
     "dependencies": {}
   },
   {
     "name": "@noodlestan/conventions-solidjs",
-    "version": "0.0.1",
+    "version": "0.2.0",
     "description": "Conventions for SolidJS, extending JSX conventions.",
     "dependencies": { "@noodlestan/conventions-jsx": "0.2.0" }
   },
   {
     "name": "@noodlestan/conventions-typescript",
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.",
     "dependencies": {}
   },
