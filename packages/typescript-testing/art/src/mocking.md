@@ -69,6 +69,49 @@ export const extractTagsMock = () => ({ extractTags: vi.fn() });
 import { extractTagsMock } from '@art-md/constructs/test-helpers/parsers/tags/extractTagsMock.js';
 ```
 
+## Convention: Helpers Import Only Public Surfaces
+
+**Summary:** Outside `test/helpers/`, helpers import only by package name — their own package's public surface (`exports["."]`) or another package's published test-helpers subpath. Never import relative paths into `src/`, and never import non-exported modules such as `private/`.
+
+**Avoid:**
+
+```ts
+// producer: src/test/helpers/log/createOperationsLogMock.ts
+import type { OperationsLog } from '../../../log/types.js';
+```
+
+**Prefer:**
+
+```ts
+import type { OperationsLog } from '@art-lib/operations';
+```
+
+Only `dist/` and `src/test/helpers/` are published, so a relative import into unpublished `src/` breaks downstream consumers (`TS2307`) even though it typechecks inside the producer repo. Runtime values a helper needs must be exported from the public surface; if a value is deliberately internal, restructure the double around public types instead of importing `private/` paths.
+
+Relative imports _within_ `src/test/helpers/` (sibling helpers) are fine.
+
+**Producer note:** Package-name imports resolve through the built `dist/*.d.ts`, so a self-consuming producer must build before linting/typechecking in its `ci` script (`build && lint`); linting a clean tree fails with `TS2307` on the package's own name.
+
+## Convention: Published Files Match Exports
+
+**Summary:** `files` in the producer's `package.json` must include every target named by `exports`, including the test-helpers subpath.
+
+**Avoid:**
+
+```json
+// producer package.json — the ./test-helpers/* target is not in the tarball
+"files": ["dist"],
+"exports": { "./test-helpers/*": { "import": "./src/test/helpers/*" } }
+```
+
+**Prefer:**
+
+```json
+"files": ["dist", "src/test/helpers", "README.md", "LICENSE-MIT", "CHANGELOG.md"]
+```
+
+Publish `src/test/helpers` only — not the whole `src/` — and keep helpers src-independent per the rule above so no other `src/` files are needed downstream.
+
 ## Convention: Helper Header Comments
 
 **Summary:** Document helper purpose with `/** @mocks ... */` or `/** @provides ... */` headers.

@@ -1,6 +1,6 @@
 {
   "name": "@noodlestan/conventions-typescript-testing",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Conventions for TypeScript testing, extending TypeScript conventions.",
   "keywords": [
     "typescript-testing",

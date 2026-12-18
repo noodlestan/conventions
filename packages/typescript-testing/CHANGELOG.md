@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## Unreleased
+
+### Changed
+
+- **Mocking** – Helpers import only public package surfaces (never relative `src/` paths or non-exported `private/` modules), and producer `files` must include every `exports` target (`dist` plus `src/test/helpers`, not the whole `src/`).
+
 ## 0.2.0
 
 ### Changed
