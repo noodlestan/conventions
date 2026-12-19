@@ -24,7 +24,7 @@ shape is in each package's `_records/package.art`.
 | SCSS — `@noodlestan/conventions-scss`                             | 0.2.0   | 0.2.0     | —                                                                                                                                                    | [index](./scss/art/index.md)               |
 | SolidJS — `@noodlestan/conventions-solidjs`                       | 0.2.0   | 0.2.0     | `@noodlestan/conventions-jsx`                                                                                                                        | [index](./solidjs/art/index.md)            |
 | TypeScript — `@noodlestan/conventions-typescript`                 | 0.2.0   | 0.2.0     | —                                                                                                                                                    | [index](./typescript/art/index.md)         |
-| TypeScript Testing — `@noodlestan/conventions-typescript-testing` | 0.2.1   | 0.2.0     | `@noodlestan/conventions-typescript`                                                                                                                 | [index](./typescript-testing/art/index.md) |
+| TypeScript Testing — `@noodlestan/conventions-typescript-testing` | 0.2.1   | 0.2.1     | `@noodlestan/conventions-typescript`                                                                                                                 | [index](./typescript-testing/art/index.md) |
 
 ## How to update this index
 

@@ -8,13 +8,7 @@
 
 **Summary:** Place the repository record at `_records/repository.art` at the repository root.
 
-**Avoid:**
-
-```text
-records/repository.art
-```
-
-**Prefer:**
+**Required:**
 
 ```text
 _records/repository.art
@@ -22,25 +16,20 @@ _records/repository.art
 
 ## Convention: Repository Record Metadata
 
-**Summary:** Record applicable repository identity, ownership, privacy, workspace, toolchain, and package-file metadata.
+**Summary:** Record applicable repository identity, ownership, workspace, toolchain, and package-file metadata.
 
-**Avoid:**
-
-```md
-## Repository: Example
-
-**Purpose:** Host the repository.
-```
-
-**Prefer:**
+**Required:**
 
 ```md
 ## Repository: Example
 
 **Purpose:** Host the repository.
+
 **Owner:** Project: Example
+
 **Canonical:** `example/example`
-**Private:** `false`
+
 **Workspaces:** None
+
 **PackageFile:** package.json
 ```
