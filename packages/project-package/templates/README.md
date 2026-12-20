@@ -20,6 +20,6 @@ This package is part of the [{{project name}}]({{project docs URL}}) project.
 
 Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
 
-Published under a [MIT license](https://noodlestan.mit-license.org/).
+Published under an [MIT license](https://noodlestan.mit-license.org/).
 
 <!-- Provenance: copied verbatim from the package record's License field. Adapt: update year and holder in this template when the record changes. -->

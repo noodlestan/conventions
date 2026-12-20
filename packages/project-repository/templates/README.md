@@ -30,6 +30,6 @@ Apply these rules to a repository that is the implementation or planning home of
 
 Copyright (c) 2026 [Noodlestan](https://noodlestan.org/).
 
-Published under a [MIT license](https://noodlestan.mit-license.org/).
+Published under an [MIT license](https://noodlestan.mit-license.org/).
 
 See [LICENSE-MIT](./LICENSE-MIT) for the full license text.
