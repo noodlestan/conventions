@@ -44,15 +44,7 @@ packages/example/_records/package.art
 
 **Summary:** Keep the package's authoritative `Purpose` and `Description` fields in its package record.
 
-**Avoid:**
-
-```md
-## Package: Example
-
-**Purpose:** See the README.
-```
-
-**Prefer:**
+**Required:**
 
 ```md
 ## Package: Example
@@ -60,4 +52,37 @@ packages/example/_records/package.art
 **Purpose:** Define example package records.
 
 **Description:** Records package identity and purpose.
+
+**Dependency Set:**
+
+- Dependency Set: Root Tools
+- Dependency Set: Root Lint
 ```
+
+Name one set per list entry, following `$OPS/knowledge/design/dependency-sets.md` §1; a comma-joined entry names no single set and cannot resolve.
+
+## Convention: Package artDependencies
+
+**Summary:** Declare package-level planning, implementation, or support relationships in the package manifest's `artDependencies` field, ordered after `publishConfig` per `$OPS/knowledge/design/npm-manifests.md`.
+
+**Required:**
+
+```json
+{
+  "name": "@art-md/parser",
+  "publishConfig": {
+    "access": "public"
+  },
+  "artDependencies": [
+    {
+      "type": "planning",
+      "repository": "noodlestan/artificial-planning",
+      "url": "https://github.com/noodlestan/artificial-planning.git",
+      "directory": "art-md/libs/parser",
+      "roles": ["primary"]
+    }
+  ]
+}
+```
+
+Use the settled form from `$OPS/knowledge/design/art-dependencies.md`: every entry carries `type` and exactly one of `repository` (a repository slug) or `package` (a canonical npm name), a mandatory `url`, and `roles: ["primary"]` in the settled reciprocal form. `directory` is mandatory on package entries and is carried on a repository entry when the target is a location inside the target repository. The planning counterpart declares this package with `type: "implementation"` and `package: "@art-md/parser"`; reciprocity is advisory (DECIDED) and missing reciprocity never blocks.

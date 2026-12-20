@@ -38,3 +38,26 @@ _records/project.art
 
 **Private:** `false`
 ```
+
+## Convention: Planning Repository artDependencies
+
+**Summary:** Declare the planning repository's implementation relationships in its root manifest's `artDependencies` field, ordered after `publishConfig` per `$OPS/knowledge/design/npm-manifests.md`.
+
+**Required:**
+
+```json
+{
+  "name": "noodlestan/artificial-planning",
+  "private": true,
+  "artDependencies": [
+    {
+      "type": "implementation",
+      "repository": "noodlestan/art-md",
+      "url": "https://github.com/noodlestan/art-md.git",
+      "roles": ["primary"]
+    }
+  ]
+}
+```
+
+Use the settled form from `$OPS/knowledge/design/art-dependencies.md`: every entry carries `type` and exactly one of `repository` (a repository slug) or `package` (a canonical npm name), a mandatory `url`, and `roles: ["primary"]` in the settled reciprocal form. At repository level the target is named by its repository slug; `directory` is mandatory on package entries and is carried on a repository entry when the target is a location inside the target repository. Reciprocity is advisory (DECIDED): one-sided declarations can be legitimate and missing reciprocity never blocks.

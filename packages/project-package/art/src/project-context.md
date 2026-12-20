@@ -75,3 +75,27 @@
 ```text
 Apply project-package + library conventions.
 ```
+
+## Convention: Reciprocal artDependencies Declarations
+
+**Summary:** Declare the package's planning relationship in its `artDependencies` field, ordered after `publishConfig` per `$OPS/knowledge/design/npm-manifests.md`, and keep the reciprocal planning-side declaration consistent with it.
+
+**Required:**
+
+```json
+{
+  "name": "@stickfoo/metro-one",
+  "private": true,
+  "artDependencies": [
+    {
+      "type": "planning",
+      "repository": "noodlestan/stickfoo-project",
+      "url": "https://github.com/noodlestan/stickfoo-project.git",
+      "directory": "metro/apps/one",
+      "roles": ["primary"]
+    }
+  ]
+}
+```
+
+Use the settled form from `$OPS/knowledge/design/art-dependencies.md`: every entry carries `type` and exactly one of `repository` (a repository slug) or `package` (a canonical npm name), a mandatory `url`, and `roles: ["primary"]` in the settled reciprocal form. Keep the two sides consistent, not identical: the planning counterpart declares this package with `type: "implementation"`, `package: "@stickfoo/metro-one"`, `directory: "apps/one"`, and `roles: ["primary"]`. Each `directory` names the target's path inside the target repository, so the values differ between the sides and must not be copied across; the settled reciprocal form carries `roles: ["primary"]` on both sides. Reciprocity is advisory (DECIDED): tools warn on one-sided pairs and never block, and one-sided declarations can be legitimate.

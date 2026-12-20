@@ -73,3 +73,27 @@ _backlog/_parking-lot.md
 ```md
 **Owner:** Project: Art MD
 ```
+
+## Convention: Planning Package artDependencies
+
+**Summary:** Declare each planning package's implementation counterpart in that package manifest's `artDependencies` field, ordered after `publishConfig` per `$OPS/knowledge/design/npm-manifests.md`.
+
+**Required:**
+
+```json
+{
+  "name": "stickfoo-project-metro-apps-one",
+  "private": true,
+  "artDependencies": [
+    {
+      "type": "implementation",
+      "package": "@stickfoo/metro-one",
+      "url": "https://github.com/noodlestan/stickfoo-metro.git",
+      "directory": "apps/one",
+      "roles": ["primary"]
+    }
+  ]
+}
+```
+
+Use the settled form from `$OPS/knowledge/design/art-dependencies.md`: every entry carries `type: "implementation"` and names the implementation package by its canonical npm name in `package` (never by repository slug), a mandatory `url`, a mandatory `directory` (the target's path inside the implementation repository), and `roles: ["primary"]`. The implementation counterpart declares the planning package with `type: "planning"`; reciprocity is advisory (DECIDED) and missing reciprocity never blocks.
