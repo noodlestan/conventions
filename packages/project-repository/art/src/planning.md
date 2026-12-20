@@ -22,13 +22,12 @@
 
 ## Convention: Project Homes
 
-**Summary:** Name the implementation repository in `Repository` and the planning repository in `Planning` when planning is separate.
+**Summary:** Name the repository where the project is hosted in `Repository`. There is no `Planning` field; planning location is expressed by record placement, `Management`, and `artDependencies`.
 
 **Prefer:**
 
 ```md
-**Repository:** Repository: Stickfoo Project
-**Planning:** Repository: Stickfoo Project
+**Repository:** Repository: Art MD
 ```
 
 ## Convention: Project Planning Scope

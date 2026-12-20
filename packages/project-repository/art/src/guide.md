@@ -8,7 +8,7 @@
 
 ## Convention: Root Record Integration
 
-**Summary:** Name both the project and repository records in the root guide's Records Management section.
+**Summary:** Name the repository record always, and the project record when the root has a roadmap (`_roadmap/`) and/or backlog (`_backlog/`), in the root guide's Records Management section.
 
 **Avoid:**
 

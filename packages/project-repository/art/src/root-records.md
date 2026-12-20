@@ -8,9 +8,9 @@
 
 ## Convention: Project Record Location
 
-**Summary:** Place the project record at `_records/project.art` in the repository that hosts the project.
+**Summary:** Place the project record at `_records/project.art` in the repository where the project is hosted, only when the repository root has a roadmap (`_roadmap/`) and/or backlog (`_backlog/`). There is no `Planning` field; planning location is expressed by record placement, `Management`, and `artDependencies`.
 
-**Required:**
+**Required when the root has planning:**
 
 ```text
 _records/project.art
@@ -18,7 +18,7 @@ _records/project.art
 
 ## Convention: Project Record Metadata
 
-**Summary:** Record the project's purpose, description, owner, keywords, privacy, and license as applicable.
+**Summary:** Record the project's purpose, description, owner when a parent project owns this project, keywords, privacy, and license as applicable. A project does not own itself: omit `Owner` when no parent project applies.
 
 **Required:**
 
@@ -28,8 +28,6 @@ _records/project.art
 **Purpose:** Express structured data in Markdown.
 
 **Description:** Language specification and libraries for structured Markdown data.
-
-**Owner:** Project: Art MD
 
 **Keywords:**
 

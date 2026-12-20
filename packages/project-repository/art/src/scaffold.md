@@ -8,7 +8,7 @@
 
 ## Convention: Project Record in Root Scaffold
 
-**Summary:** Add `_records/project.art` to the repository scaffold required by the repository conventions.
+**Summary:** Add `_records/project.art` to the repository scaffold required by the repository conventions only when the repository root has a roadmap (`_roadmap/`) and/or backlog (`_backlog/`).
 
 **Prefer:**
 

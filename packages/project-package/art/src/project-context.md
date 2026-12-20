@@ -66,6 +66,24 @@
 **Backlog:** Project: Art MD
 ```
 
+## Convention: Planning-Side Project Record
+
+**Summary:** Where a package has its own roadmap (`_roadmap/`) and/or backlog (`_backlog/`), carry its project record at `_records/project.art`. The `Repository` field names the planning repository where the project is hosted; there is no `Planning` field, and `Owner` names a parent project only when one applies (a project does not own itself).
+
+**Required when the package has its own planning:**
+
+```md
+## Project: Metro One
+
+**Owner:** Project: Stickfoo Project
+
+**Repository:** Repository: Stickfoo Project
+
+**Resources:**
+
+- Package: Metro One
+```
+
 ## Convention: Behavior Boundary
 
 **Summary:** Leave application and library behavior rules to their owning packages; keep only project context here.

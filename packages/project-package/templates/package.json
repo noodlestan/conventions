@@ -1,0 +1,16 @@
+{
+  "name": "{repository}-{package-path-kebab}",
+  "description": "{project description}",
+  "private": true,
+  "artDependencies": [
+    {
+      "type": "implementation",
+      "package": "{canonical-package-name}",
+      "url": "https://github.com/{owner}/{implementation-repository}.git",
+      "directory": "{implementation-package-path}",
+      "roles": [
+        "primary"
+      ]
+    }
+  ]
+}

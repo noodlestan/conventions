@@ -1,0 +1,25 @@
+# Module
+
+## Project: {Package Name}
+
+**Purpose:** {purpose}
+
+**Description:** {description}
+
+**Owner:** Project: {Parent Project Name}
+
+**Repository:** Repository: {Hosting Repository Name}
+
+**Resources:**
+
+- Package: {Package Name}
+
+**Keywords:**
+
+- {keyword}
+
+**Private:** `false`
+
+**Management:** {planning workflows and package-local backlog}
+
+**License:** License: {license}
