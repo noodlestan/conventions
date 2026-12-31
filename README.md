@@ -20,6 +20,7 @@ The convention documents live under their approved package boundaries. See the [
 
 - **$** `npm run lint` — Lint markdown files.
 - **$** `npm run ci` — Run all CI scripts in all packages.
+- **$** `npm run peer:check` — Enforce Noodlestan Commons conventions.
 
 ## License
 

@@ -116,6 +116,7 @@ Runs automatically on pre-commit hook (from the repository root):
 
 ```bash
 npm run ci # lint
+npm run peer:check # enforces Noodlestan commons conventions
 ```
 
 CI fails if the regenerated index differs from what is staged; regenerate and stage it before committing. See `knowledge/design/scripts.md`.
