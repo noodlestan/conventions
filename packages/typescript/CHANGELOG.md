@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 0.3.0
+
+### Changed
+
+- **Types / No Interface** – Prefer `type` declarations and allow `interface` only where declaration merging is required.
+- **Explicit Code / Boolean Naming** – Replace `interface` examples with `type` declarations to match No Interface.
+
 ## 0.2.0
 
 ### Changed

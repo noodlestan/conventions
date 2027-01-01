@@ -1,6 +1,6 @@
 {
   "name": "@noodlestan/conventions-typescript",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "Conventions for TypeScript source code, filesystem rules, control flow, naming and formatting conventions.",
   "keywords": [
     "typescript",
