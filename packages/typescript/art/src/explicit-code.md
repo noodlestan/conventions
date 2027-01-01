@@ -132,20 +132,20 @@ export const notAllCapsName = '';
 
 ```ts
 const isActive = true;
-interface {
+type Toggle = {
   readonly isVisible: boolean;
   active: () => boolean;
-}
+};
 ```
 
 **Prefer:**
 
 ```ts
 const active = true;
-interface {
+type Toggle = {
   readonly visible: boolean;
   isActive: () => boolean;
-}
+};
 ```
 
 ## Convention: Plural Arrays

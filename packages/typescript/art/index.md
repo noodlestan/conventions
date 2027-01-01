@@ -35,7 +35,7 @@
 
 :READ `./src/types.md` for expanded rules and examples.
 
-- **No Interface** – Use `type` declarations instead of `interface` declarations.
+- **No Interface** – Prefer `type` declarations; use `interface` only where its declaration-merging semantics are required.
 - **No Nested Type Declarations** – Avoid nested type declarations. Extract non-trivial object types, inline generic arguments, and multiple compositions into named types. Simple nested objects and linear intersections may remain inline.
 - **Order Types by Dependency** – Declare types before the types that use them. Types with no dependencies come first, followed by types that depend on them.
 
