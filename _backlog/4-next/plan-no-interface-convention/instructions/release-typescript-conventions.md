@@ -115,7 +115,7 @@ npm run peer:check
 
 ## Changes
 
-Bump `@noodlestan/conventions-typescript` from `0.2.0` to `0.3.0` and create the release commits. Generated metadata changes because `npm run ci` runs `npm run check:package-index`, which regenerates `$CONVENTIONS/meta/conventions.json` and `$CONVENTIONS/packages/index.md` from each package's `package.json` and `npm info` version. The release commit itself must remain ONLY `package.json` + `CHANGELOG.md`. **OPEN QUESTION — NOT YET APPROVED:** to keep that release commit limited to two files, Step 4 uses `git commit --no-verify`; the user has not approved this mechanism yet (see the plan's Decisions / Open Questions). Do NOT execute Step 4 until the delegator confirms the user approved `--no-verify`; if not approved, REPORT A BLOCKER instead of committing. Do not publish anything.
+Bump `@noodlestan/conventions-typescript` from `0.2.0` to `0.3.0` and create the release commits. Generated metadata changes because full `npm run ci` runs `npm run check:package-index`, which regenerates `$CONVENTIONS/meta/conventions.json` and `$CONVENTIONS/packages/index.md` from each package's `package.json` and `npm info` version. The release commit itself must remain ONLY `package.json` + `CHANGELOG.md`. The pre-commit hook runs `npm run ci:pre-commit`, which excludes `check:package-index` so the intermediate release-sequence commits are not blocked; all commits run with hooks enabled and no bypass flags. Full `npm run ci` enforces the package-index check on the final tree. Do not publish anything.
 
 ## Steps
 
@@ -188,17 +188,15 @@ Expected: the first command matches the summary; the second returns no matches.
 
 ### Step `4 / 7` — Commit `release-typescript` (ONLY package.json + CHANGELOG.md)
 
-**OPEN QUESTION — STOP IF NOT APPROVED:** this step bypasses pre-commit with `--no-verify`. The user has not approved this mechanism yet. Confirm with the delegator/user before executing; if approval is missing, REPORT A BLOCKER.
-
 1. Stage ONLY:
 
    - `$CONVENTIONS_TS/package.json`
    - `$CONVENTIONS_TS/CHANGELOG.md`
 
-2. Create the commit without running the pre-commit index check, because the intentionally separate generated-metadata commit has not landed yet:
+2. Create the commit with hooks enabled. The pre-commit hook runs `peer:check` and `ci:pre-commit`; it does not run `check:package-index`, so the intentionally separate generated-metadata commit is not blocked:
 
    ```bash
-   git -C $CONVENTIONS commit --no-verify \
+   git -C $CONVENTIONS commit \
      --only packages/typescript/package.json packages/typescript/CHANGELOG.md \
      -m "release(typescript): 0.3.0." \
      -m "- Allow interface where declaration merging is required; align Boolean Naming examples."
@@ -219,7 +217,7 @@ Expected: the first command matches the summary; the second returns no matches.
    - `$CONVENTIONS/meta/conventions.json`
    - `$CONVENTIONS/packages/index.md`
 
-2. Commit (hooks enabled; `check:package-index` must pass because the generated files are now staged and match):
+2. Commit (hooks enabled; `check:package-index` runs in full `npm run ci` once these generated files are committed):
 
    ```bash
    git -C $CONVENTIONS commit \
@@ -227,7 +225,7 @@ Expected: the first command matches the summary; the second returns no matches.
      -m "configs(conventions): Sync generated package metadata for typescript 0.3.0."
    ```
 
-3. Verify the commit contains ONLY those two files and `npm run ci` passes at the time of the commit.
+3. Verify the commit contains ONLY those two files and `npm run ci` passes on the synced tree.
 
 ### Step `6 / 7` — Commit `update-lockfile-typescript`
 

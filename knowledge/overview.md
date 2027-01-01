@@ -72,4 +72,4 @@ Packages are published to npm independently. A release bumps the package version
 
 ### Verification and planning
 
-`npm run ci` runs the repository lint through pre-commit hooks. Planning lives under `_backlog/` and `_roadmap/`, constrained by [principles.md](principles.md) and the ADRs.
+Pre-commit hooks run the repository lint, script tests, and package CI through `npm run ci:pre-commit`; `npm run ci` additionally runs `check:package-index` on the full tree. Planning lives under `_backlog/` and `_roadmap/`, constrained by [principles.md](principles.md) and the ADRs.

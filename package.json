@@ -42,6 +42,7 @@
     "lint:fix": "prettier . -c --write && eslint . --fix",
     "test:scripts": "vitest run --silent=passed-only --coverage --dir scripts/",
     "ci:root": "npm run lint && npm run test:scripts && npm run check:package-index",
+    "ci:pre-commit": "npm run lint && npm run test:scripts && turbo run ci",
     "ci": "npm run ci:root && turbo run ci",
     "peer:check": "commons-peer-cli check"
   },

@@ -115,8 +115,8 @@ On success it rewrites `meta/conventions.json` and `packages/index.md` from the 
 Runs automatically on pre-commit hook (from the repository root):
 
 ```bash
-npm run ci # lint
+npm run ci:pre-commit # lint, script tests, and package CI (without the package-index check)
 npm run peer:check # enforces Noodlestan commons conventions
 ```
 
-CI fails if the regenerated index differs from what is staged; regenerate and stage it before committing. See `knowledge/design/scripts.md`.
+`npm run ci` includes `check:package-index` and fails if the regenerated index differs from what is staged; regenerate and stage it before running the full CI. The package-index check does not run on pre-commit, so intermediate release-sequence commits are not blocked. See `knowledge/design/scripts.md`.

@@ -37,5 +37,6 @@
 - Outputs derive from `manifest.name`, `version`, `description`, `dependencies`, `publishedVersion`, and package discovery. Record fields feed warnings only.
 - The diff is against the git index, not `HEAD`: a staged regeneration passes, an unstaged one fails. Untracked outputs are invisible to `git diff`, so both files must stay tracked.
 - The check rewrites the files in place and does not restore them; regenerate, stage, then check.
-- `ci:root` runs the check as part of `npm run ci`, which also runs on the pre-commit hook.
+- `ci:root` runs the check as part of `npm run ci`.
+- The pre-commit hook runs `npm run ci:pre-commit`, which excludes the check so intermediate release-sequence commits (release, generated metadata, lockfile) are not blocked; run `npm run ci` on the final tree.
 - The check delegates by npm script name, coupling it to the generator's CLI and exit codes.
